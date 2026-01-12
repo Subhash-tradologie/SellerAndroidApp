@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="textsize_small">12dp</dimen>
+    <dimen name="textsize_xsmall">14dp</dimen>
+    <dimen name="textsize_medium">16dp</dimen>
+    <dimen name="textsize_normal">12dp</dimen>
+    <dimen name="textsize_twenty">20dp</dimen>
+    <dimen name="textsize_twentytwo">22dp</dimen>
+
+    <dimen name="list_padding">0dp</dimen>
+    <dimen name="list_item_padding">16dp</dimen>
+
+    <dimen name="textsize_medium_extra">18dp</dimen>
+    <dimen name="text_size_xsmall">14sp</dimen>
+
+
+</resources>

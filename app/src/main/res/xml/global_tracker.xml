@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <integer name="ga_sessionTimeout">300</integer>
+
+    <bool name="ga_autoActivityTracking">true</bool>
+
+    <screenName name="com.google.android.gms.analytics.samples.mobileplayground.ScreenviewFragment">Tradologie Seller ScreenViewScreen</screenName>
+    <screenName name="com.google.android.gms.analytics.samples.mobileplayground.EcommerceFragment">Tradologie Seller EcommerceScreen
+</screenName>
+
+    <string name="ga_trackingId">UA-76549483-4</string>
+
+</resources>

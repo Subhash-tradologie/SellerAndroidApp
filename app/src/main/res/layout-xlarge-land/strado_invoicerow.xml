@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layoutInvoiceRow"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:gravity="center_vertical"
+    android:minHeight="40dp"
+    android:orientation="horizontal"
+    android:padding="4dp">
+
+
+    <TextView
+        android:id="@+id/txtSNo"
+        android:layout_width="55dp"
+        android:layout_height="wrap_content"
+        android:gravity="left|top"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="S.No"
+        android:textColor="@color/black" />
+
+    <TextView
+        android:id="@+id/txtInvoiceNumber"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:layout_weight="1.5"
+        android:background="@drawable/hover"
+        android:gravity="left|top"
+        android:includeFontPadding="false"
+        android:padding="4dp"
+        android:text="Invoice\nNumber"
+        android:textColor="@color/white" />
+
+
+    <TextView
+        android:id="@+id/txtOrderNumber"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:layout_weight="1.5"
+        android:gravity="left|top"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="Order\nNumber"
+        android:textColor="@color/black" />
+
+    <TextView
+        android:id="@+id/txtInvoiceStatus"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:layout_weight="1"
+        android:gravity="left|top"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="Invoice\nStatus"
+        android:textColor="@color/black" />
+
+    <TextView
+        android:id="@+id/txtInvoiceDate"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:layout_weight="1"
+        android:gravity="left|top"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="Invoice\nDate"
+        android:textColor="@color/black" />
+
+    <TextView
+        android:id="@+id/txtTruckNo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:layout_weight="1"
+        android:gravity="left|top"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="Truck\nNumber"
+        android:textColor="@color/black" />
+
+    <TextView
+        android:id="@+id/txtGrossWeight"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:layout_weight="1"
+        android:gravity="left|top"
+        android:includeFontPadding="false"
+        android:padding="4dp"
+        android:text="Gross\nWeight"
+        android:textColor="@color/black" />
+
+    <TextView
+        android:id="@+id/txtTareWeight"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:layout_weight="1"
+        android:gravity="left|top"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="Tare\nWeight"
+        android:textColor="@color/black" />
+
+    <TextView
+        android:id="@+id/txtNetWeight"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:layout_weight="1"
+        android:gravity="left|top"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="Net\nWeight"
+        android:textColor="@color/black" />
+
+</LinearLayout>

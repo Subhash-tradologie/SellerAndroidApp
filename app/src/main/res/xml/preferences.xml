@@ -1,0 +1,23 @@
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <com.tradologie.seller.fragment.UserPreferenceCategory
+        android:title="About App">
+        <Preference
+            android:key="applicationmenu"
+            android:summary=""
+            android:title="Application Version"></Preference>
+        <Preference
+            android:key="ratemenu"
+            android:summary=""
+            android:title="Rate us in Google Play"></Preference>
+        <Preference
+            android:key="feedbackmenu"
+            android:summary="Tell us what you think or report a problem"
+            android:title="Send feedback"></Preference>
+        <Preference
+            android:key="deviceId"
+            android:summary=""
+            android:title="Device ID"></Preference>
+    </com.tradologie.seller.fragment.UserPreferenceCategory>
+
+</PreferenceScreen>

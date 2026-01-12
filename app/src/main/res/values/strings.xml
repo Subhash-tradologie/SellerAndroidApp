@@ -1,0 +1,335 @@
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <!--Facebook -->
+    <string name="facebook_not_set">It seems your Facebook account is not set. You can configure it in Settings facebook.</string>
+    <string name="no_account_configured">No Account Configured.</string>
+    <string name="facebook_app_id">198256277637634</string>
+    <string name="fb_login_protocol_scheme">fb198256277637634</string>
+
+    <!--App Flyer Key-->
+    <string name="Dev_Key">Jcn2FDPmxo2EKPTL3GJHqD</string>
+
+    <!--Menu Name-->
+    <string name="dashboard">Dashboard</string>
+    <string name="negotiation">Negotiation</string>
+    <string name="share">Share</string>
+    <string name="logout">Logout</string>
+    <string name="aboutus">About us</string>
+    <string name="setting">Settings</string>
+    <string name="accounts">Accounts</string>
+    <string name="negotiation_order_history">Negotiation Order History</string>
+    <string name="aboutUs">About Us</string>
+    <string name="privacyPolicy">Privacy Policy</string>
+    <string name="AccountDetails">Account Details</string>
+    <string name="ContactTradologie">Contact Tradologie</string>
+    <string name="TradePolicy">Trade Policy</string>
+    <string name="Escrow">Escrow</string>
+    <string name="termsOfUse">Terms of Use</string>
+    <!--Ending menu Name-->
+
+    <string-array name="paymet_mode">
+        <item>Select Payment Mode</item>
+        <item>Cheque</item>
+        <item>DD</item>
+        <item>Transaction</item>
+    </string-array>
+
+    <string name="app_name">Tradologie Seller</string>
+    <string name="txt_coypright">&#169; 2019 supplier.tradologie.com | All right reserved</string>
+    <string name="tradologieurl">supplier.tradologie.com</string>
+    <string name="email_userId">Email Address / UserID</string>
+    <string name="password">Password</string>
+    <string name="successvalue">1</string>
+    <string name="tagsuccess">success</string>
+    <string name="tokenvalue">2018APR031848</string>
+    <string name="tagdetails">detail</string>
+    <string name="drawer_open">Slider Menu Opened</string>
+    <string name="drawer_close">Slider Menu Closed</string>
+    <string name="defaultvalue">""</string>
+    <string name="defaultcasevalue">0</string>
+    <string name="errorissue">There seems to be a problem! Please try again!</string>
+    <string name="main_yes">Yes</string>
+    <string name="main_cancel">Close</string>
+    <string name="main_exitText">Really Exit?</string>
+    <string name="main_deleteText">Really Delete?</string>
+    <string name="main_savepassword">Save password?</string>
+    <string name="main_logout">Really Logout?</string>
+    <string name="main_confimationText">Are you sure you want to exit?</string>
+    <string name="main_logoutconfimation">Are you sure you want to Logout?</string>
+    <string name="main_deleteconfirmation">Do you want to delete this Item</string>
+    <string name="main_saveconfirmation">Do you want to save your password for this apps?</string>
+    <string name="share_header">Choose..</string>
+    <string name="share_subject_text">Try out Tradologie App</string>
+    <string name="share_url_playstore">Hey! Have you tried Tradologie mobile app yet? \\n\\nI think you\\\'d like it. \\n\\n https://play.google.com/store/apps/details?id=com.tradologie.seller</string>
+
+    <string name="logging">Logging in..</string>
+    <string name="err_msg_id">Enter valid user ID</string>
+    <string name="err_msg_password">Enter the password</string>
+    <string name="loginerror">Login Failed!! Please try again !!</string>
+    <string name="loadingerror">Tradologie requires Internet Connection. Kindly Check Internet Settings and Try Again.</string>
+    <string name="action_login">Login</string>
+    <string name="pleasewaittext">Please wait...</string>
+    <string name="action_contact">Contact Us</string>
+    <string name="hint">Supplier</string>
+    <string name="noData">No details Found...</string>
+
+    <string name="enquirySellerAcceptance">Enquiry Seller Acceptance</string>
+    <string name="participating">Participating</string>
+    <string name="notParticipating">Not Participating</string>
+    <string name="errorQtyMax">Participating Quantity cannot be more than total quantity</string>
+    <string name="errorQtyMin">Participating quantity should be greater than Minimum quantity</string>
+    <string name="titlePayment">Payment</string>
+
+    <!--For Payment-->
+    <string name="negotiationCode">Negotiation Code : </string>
+    <string name="negotiationNames">Negotiation Name :</string>
+    <string name="hintOnline">Online (Credit Card/Debit Card/Net Banking)</string>
+    <string name="hintOffOnline">Offline (Cheque/DD/Wire Transfer)</string>
+    <string name="errorPaymentMode">Please Select Payment Mode.</string>
+    <string name="errorPaymenDate">Please Select Payment Date</string>
+    <string name="errorsaving">Field is Required</string>
+
+    <string name="Rs">\u20B9</string>
+    <string name="sp_month_sel">Select Month</string>
+    <string name="sp_year_sel">Select Year</string>
+    <string name="termsConditions">Please accept the Trade Policy and payment Condition of Tradologie.com</string>
+    <string name="errAmount">Amount is Null</string>
+
+    <string-array name="paymentOption">
+        <item>Select Payment Option</item>
+        <item>Net Banking</item>
+        <item>IMPS</item>
+        <!--  <item>Wallet</item>  -->
+    </string-array>
+
+    <string-array name="bank">
+        <item>Select Bank</item>
+        <item>Atom Bank</item>
+    </string-array>
+
+    <string-array name="paymentMode">
+        <item>Select Payment Mode</item>
+        <item>Credit Card</item>
+        <item>Debit Card</item>
+    </string-array>
+    <string-array name="cardAssociate">
+        <item>Select Card Type</item>
+        <item>VISA</item>
+        <item>Maestro</item>
+        <item>Master</item>
+    </string-array>
+
+    <string-array name="sprfilterData">
+        <item>Negotiation No</item>
+        <item>Min Quantity</item>
+        <item>Total Quantity</item>
+    </string-array>
+
+    <string-array name="sprfilterOrderHistory">
+        <item>Order No</item>
+        <item>GPS Code</item>
+        <item>Min Quantity</item>
+        <item>Total Quantity</item>
+        <item>Order Status</item>
+    </string-array>
+
+    <string name="notparticipatingconfirmation">Are you sure to do not participate in Enquiry</string>
+    <string name="participatingconfirmation">Are you sure to participate in Enquiry</string>
+    <string name="main_ntParticipating">Not Participating</string>
+    <string name="main_Participating">Participating</string>
+    <string name="msgTransaction">Your Offline Payment Process Successfully. Please wait for confirmation.</string>
+    <string name="main_offlinetitle">Offline Payment</string>
+    <string name="search">Search</string>
+    <string name="counterOffer">Negotiation Seller Detail</string>
+    <string name="email">info@tradologie.com</string>
+    <string name="chooser_title">Choose File</string>
+    <string name="titleInvoice">Auction Invoice List</string>
+    <string name="titleBillingDispatch">Billing Dispatch Details</string>
+    <string name="main_completesubmittion">Are You Sure want to complete this Order. Information cannot be changed once submitted</string>
+    <string name="main_submit">Saving Details?</string>
+    <string name="titleOrderHistory">Order History</string>
+
+    <string name="noConnectionmessage">Please check your internet connectivity and try again</string>
+    <string name="noConnection">No Connection</string>
+    <string name="retry">Retry</string>
+    <string name="contact_phone">0120-4803600</string>
+
+    <string name="address">Green Boulevard, Plot No. B-9/A, 6th Floor, Tower B, Sector 62, Noida, Uttar Pradesh - 201309 (India)</string>
+    <string name="contact_no">+91-120-4148742, 4148743, +91-8595957412</string>
+    <string name="stay_connected">STAY CONNECTED</string>
+    <string name="main_confirmationmessage">You are being redirected to our website supplier.tradologie.com</string>
+
+    <!--End of DateTime Label-->
+
+
+    <!--About us content-->
+    <string name="aboutus_Text"><![CDATA[tradologie.com has been setup with an aim of digitalizing the current Import-Export trade & the bulk Domestic Trade by setting up a market place which brings the manufacturers directly in contact with bulk consumers across the world. The company aims to providing the stakeholders, a platform, which replicates the current trade practices and provides enquiry to payment (End-to-End) solution to help them in conducting international business in a transparent and cost efficient manner.  \n \nThe company, in the first phase, plans to focus its efforts in tapping the Middle East market and service their needs of 16 basic products of mass consumption in the initial phase and plans to tap suppliers in 8 different countries, initially, which are capable of catering to the needs of the region.  \n \nWith the help of a robust technology framework and a hardworking team having knowledge of doing business in the Middle East, the company believes that it shall be able to rope in a vast majority of buyers and Government Procurement Departments in the region by providing them an alternative to the time consuming and costly tendering system which narrows their reach to a few global suppliers due to the highly fragmented nature of the market.]]></string>
+    <string name="Term1">The following policy statement is applicable for all information gathering and dissemination practices followed by Super E-factory depot Pvt. Ltd. for the individuals visiting www.tradologie.com (“Site”). By using the Site, you consent to collection and dissemination of information in terms of the policy below. The same is subject is to change at any time without notice.</string>
+    <string name="Term2">When you use the Site, tradologie.com collect’s and stores your information which is provided by you from time to time such as email address, name, phone number, credit card / debit card / other payment instrument details etc, to provide you a safe, efficient, smooth and customized experience.  \ntradologie.com may automatically track certain information about you based upon your behavior on our Site. The same may be undertaken through data collection devices such as \"cookies\" (temporary or permanent) on the Site. This information may include the URL that you just came from (whether this URL is on our Website or not), which URL you next go to (whether this URL is on our Website or not), your computer browser information, IP address etc.</string>
+    <string name="Term3">The information collected is utilized for our research either independently or/and with our associated organization to understand users\' demographics, interests, and behavior. The information is compiled and analyzed on an aggregated basis. tradologie.com uses your contact information to send you offers based on your previous orders and your interests. However, you will have an opt-out choice to not receive the non-essential information.  \ntradologie.com uses the collected information to resolve disputes; troubleshoot problems; help promote a safe service; collect money; measure consumer interest in our products and services, inform you about online and offline offers, products, services, and updates; customize your experience; detect and protect us against error, fraud and other criminal activity; enforce our terms and conditions; and as otherwise described to you at the time of collection.  \ntradologie.com uses your IP address to help diagnose problems with our server, and to administer our Site. Your IP address is also used to help identify you and to gather broad demographic information.  \ntradologie.com may use third-party advertising companies to serve ads when you visit our Site. These companies may use collected information about your visits to this and other websites in order to provide advertisements about goods and services of interest to you.</string>
+    <string name="Term4">tradologie.com may share all collected information with our other corporate entities, affiliates and/or to third parties. These entities and affiliates may market to you as a result of such sharing unless you explicitly opt-out. This disclosure may be to facilitate marketing and advertising activities, prevent or investigate fraudulent activities or meet our legal obligations.  \ntradologie.com may disclose in its discretion collected information if required to do so by law or in the good faith belief that such disclosure is reasonably necessary to respond to subpoenas, court orders, or other legal process.  \ntradologie.com and our affiliates will share / sell some or all of your personal information with another business entity should we (or our assets) plan to merge with, or be acquired by that business entity, or re-organization, amalgamation, restructuring of business. Should such a transaction occur that other business entity (or the new combined entity) will be required to follow the privacy policy applicable with respect to your collected information.</string>
+    <string name="Term5">tradologie.com’s has stringent security measures in place to protect the loss, misuse, and alteration of the information under our control. Whenever you change or access your account information, tradologie.com offers the use of a secure server. Once your information is in our possession we adhere to strict security guidelines, protecting it against unauthorized access.</string>
+    <string name="Term6">In accordance with Information Technology Act 2000 and rules made there under, the name and contact details of the Grievance Officer are provided below:</string>
+    <string name="Term7">Sahil Arora \nChief Operating Officer \n0120-2402042</string>
+
+
+    <string name="alreadyCustomer">Already a customer? Sign In</string>
+    <string name="newUser">New to Tradologie.com? Create an account</string>
+    <string name="hintpassword">Enter your password</string>
+    <string name="forgotpass"><u>Forgot password ?</u></string>
+
+    <string name="name">Name</string>
+    <string name="hint_yourname">Your Name</string>
+    <string name="hint_yourmobile">Your Mobile Number</string>
+    <string name="hint_emails">Your Email</string>
+    <string name="selectAccount">Select Account Type</string>
+    <string name="headerPassword">Password</string>
+    <string name="confirmPassword">Confirm Password</string>
+    <string name="emails">Email</string>
+    <string name="mobile">Mobile</string>
+    <string name="link_terms"><![CDATA[I Agree with the Privacy Policy & Term of use of Tradologie.com]]></string>
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="signing_in">Signing in ...</string>
+
+
+    <!--App Update Config-->
+    <string name="title_update">Tradologie Just Got Better</string>
+    <string name="update_update">Upgrade to the latest version</string>
+    <string name="update">UPDATE</string>
+    <string name="update_update1">of Tradologie Now.</string>
+    <string name="cancels">CANCEL</string>
+
+
+    <!--localstorage-->
+    <string name="empty_directory">Empty Directory</string>
+    <string name="storage_removed">Storage was removed or unmounted.</string>
+    <string name="choose_file">Select a file</string>
+    <string name="error_selecting_file">Error selecting File</string>
+    <string name="internal_storage">Internal storage</string>
+    <!--end local Storage-->
+
+    <string name="hedingSupplierDetails">SUPPLIER DETAILS</string>
+    <string name="submit">SUBMIT</string>
+    <string name="profileUpload">Profile Upload</string>
+    <string name="noFileChoosen">No File Chosen</string>
+    <string name="annualTurnOver">Annual TurnOver</string>
+    <string name="hint_TurnOver">Your Annual TurnOver</string>
+    <string name="yearStatblishment">Year Of Establishment</string>
+    <string name="hint_yearOfEstablishment">Your Year Of Establishment</string>
+    <string name="areaOfOperation">Area Of Operation</string>
+    <string name="hint_areaOfOperation">Your Area Of Operation</string>
+    <string name="vendorLogo">Vendor Logo</string>
+    <string name="ebrochure">E-Brochure</string>
+    <string name="uploadFile">Upload File</string>
+    <string name="hedingVendorDetails">VENDOR DETAILS</string>
+    <string name="vendorCode">Vendor Code :</string>
+    <string name="Manufacturer">Manufacturer :</string>
+    <string name="Trader">Trader :</string>
+    <string name="main_YES">YES</string>
+    <string name="no">NO</string>
+    <string name="Description">Description</string>
+    <string name="hint_Description">Enter Few Lines</string>
+    <string name="hedingCompanyDetails">COMPANY DETAILS</string>
+    <string name="companyName">Company Name</string>
+    <string name="hint_yourCompany">Your Company Name</string>
+    <string name="brandName">Brand Name / Vendor Short Name</string>
+    <string name="hint_BrandName">Your Brand Name</string>
+    <string name="companyPanNo">Company PAN No</string>
+    <string name="hint_yourCompanyPan">Your Company PAN No</string>
+    <string name="compantGST">Company Registration No. / GSTIN</string>
+    <string name="hint_Gst">Your Company Registration No / GSTIN</string>
+    <string name="IncorporationDate">Incorporation Date</string>
+    <string name="selectCompanyType">Company Type</string>
+    <string name="TimeZone">Time Zone</string>
+    <string name="Country">Country</string>
+    <string name="Other">Other</string>
+    <string name="ISD">ISD</string>
+    <string name="StateProvince">State/Province</string>
+    <string name="City">City</string>
+    <string name="STD">STD</string>
+    <string name="Area">Area</string>
+    <string name="Address">Address</string>
+    <string name="hintAddress">Your Address</string>
+    <string name="ZipCode">Zip/Postal Code</string>
+    <string name="hintZipCode">Your Zip/Postal Code</string>
+    <string name="hedingBankDetails">BANK DETAILS</string>
+    <string name="AccountName">Account Name</string>
+    <string name="hintAccountName">Your Account Name</string>
+    <string name="AccountNumber">Account Number</string>
+    <string name="hintAccountNumber">Your Account Number</string>
+    <string name="BankName">Bank Name</string>
+    <string name="hintBankName">Your Bank Name</string>
+    <string name="Branch">Branch</string>
+    <string name="hintBranch">Your Branch</string>
+    <string name="IFSCCode">IFSC Code</string>
+    <string name="hintIFSCCode">Your IFSC Code</string>
+    <string name="UploadCancelCheque">Upload Cancel Cheque</string>
+    <string name="hedingLegalDocuments">LEGAL DOCUMENTS</string>
+    <string name="hintDownloadSellerDocument"> <u>Click here to download Seller Agreement</u> </string>
+    <string name="SellerAgreement">Seller Agreement</string>
+    <string name="sellerNotes">Please download &amp; print the Seller agreement and fill all the details. Kindly sign &amp; upload the filled agreement for our reference</string>
+    <string name="PrivacyAgreement"> <u>Click here to download Privacy Agreement</u> </string>
+    <string name="hedingSellingLoctaion">VENDOR SELLING LOCATION DETAILS</string>
+    <string name="hedingBulkRetail"><![CDATA[BULK & RETAIL DETAILS]]></string>
+
+
+    <string name="capture">Take Photo</string>
+    <string name="library">Choose from Library</string>
+    <string name="addphoto">Add Photo!</string>
+    <string name="forleaveNohintvalue">No</string>
+    <string name="Certifications">Certifications</string>
+    <string name="hint_Certifications">Your Certifications</string>
+    <string name="fileDescription">Download in progress...</string>
+    <string name="downloaddocumentrequest">Downloading file...</string>
+    <string name="enabledownloadmanager">Download Manager is disabled! Please enable Download Manager and try again!!</string>
+    <string name="downloadmanagererror">Error!</string>
+    <string name="downloadmanagerok">Enable</string>
+    <string name="downloadstring">Download</string>
+    <string name="downloadcancelstring">Cancel</string>
+    <string name="downloadcancelrequest">Download Cancelled</string>
+    <string name="error_close_text">Close</string>
+
+
+    <string name="close">Close</string>
+    <string name="myAccount">My Account</string>
+    <string name="uploadedSellerAgreement"><u>Download Seller Agreement</u></string>
+
+    <string name="delete">Delete?</string>
+    <string name="deletemessage">Are you sure you want to delete?</string>
+    <string name="cancel">Cancel</string>
+    <string name="yes">Yes</string>
+    <string name="Group">Group</string>
+    <string name="Bidding">Bidding :</string>
+    <string name="Enabled">Enabled :</string>
+    <string name="msgAddNewBulkRetail"><![CDATA[Add New Bulk & Retail]]></string>
+    <string name="hedingAddAuth">Add New Authorization</string>
+    <string name="hedingAddAuth1">Add Authorization</string>
+    <string name="Continue">Continue</string>
+    <string name="alert">Alert?</string>
+    <string name="completionMessage">\u2022 Your registration process is completed, but there are further additional information are required. </string>
+    <string name="completionMessage1">\u2022 Do you want to continue.</string>
+    <string name="notification">Notification</string>
+
+    <string name="hintAddressLocation">You have to Add an Address to Create Negotiation</string>
+    <string name="hintPassAsistMsg">Enter the email address associated with your Tradologie account.</string>
+    <string name="hintPassAsist">Password assistance</string>
+    <string name="hintContinue">Continue</string>
+    <string name="hintPassAsist1">Has your email address changed?</string>
+    <string name="hintPassAsistMsg1">If you no longer use e-mail address associated with your Tradologie account, you may contact Customer Service for help restoring access to your account.</string>
+    <string name="newPassword">Enter new password</string>
+    <string name="reEnterNewPass">Re-enter new password</string>
+    <string name="saveChanges">Save changes</string>
+    <string name="securePasswordtips">Secure password tips:</string>
+    <string name="bullets">\u2022 </string>
+    <string name="securePasswordtipsMsg">Use at least 8 characters, a combination of number and letter is best.</string>
+    <string name="securePasswordtipsMsg1">Do not use the same password you have used with us previously.</string>
+    <string name="securePasswordtipsMsg2">Do not use dictionary words, your name, e-mail address, mobile number.</string>
+    <string name="hintLogin">Please click here to [login]</string>
+    <string name="success">1</string>
+    <string name="resendEmail">Resend E-mail</string>
+    <string name="acPendingText2">In Order to activate your account, please help us to verify yourself.</string>
+    <string name="channel_name">Tradologie_Seller</string>
+
+</resources>

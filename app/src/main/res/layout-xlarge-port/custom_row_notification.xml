@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_view"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="7dp"
+    android:layout_marginRight="7dp"
+    android:layout_marginTop="7dp"
+    android:foreground="?android:attr/selectableItemBackground"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="3dp"
+    app:cardElevation="5sp"
+    app:contentPadding="3dp">
+
+    <LinearLayout
+        android:id="@+id/mainRelativeLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:baselineAligned="false"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/notification_layer"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/labelheading"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="2dp"
+                android:text="sfnsdnjks"
+                android:textColor="@color/black"
+                android:fontFamily="@font/opensans_regular"
+                android:includeFontPadding="false"
+                android:textSize="@dimen/textsize_medium_extra"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/labelDescription"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/labelheading"
+                android:layout_marginBottom="1dp"
+                android:padding="2dp"
+                android:text="ekmkemkek"
+                android:fontFamily="@font/opensans_regular"
+                android:includeFontPadding="false"
+                android:textColor="@color/black"
+                android:textSize="@dimen/textsize_medium" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/notificationImage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="3dp"
+            android:scaleType="fitCenter" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal"
+            android:padding="2dp">
+
+            <TextView
+                android:id="@+id/startDate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/labelDescription"
+                android:layout_weight="1"
+                android:text="nfrnewjkfrnref"
+                android:textColor="@color/black"
+                android:fontFamily="@font/opensans_regular"
+                android:includeFontPadding="false"
+                android:textSize="@dimen/textsize_medium" />
+
+            <TextView
+                android:id="@+id/endDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_below="@+id/labelDescription"
+                android:layout_marginRight="2dp"
+                android:text="jfejkekre"
+                android:textColor="@color/black"
+                android:fontFamily="@font/opensans_regular"
+                android:includeFontPadding="false"
+                android:textSize="@dimen/textsize_medium" />
+        </LinearLayout>
+    </LinearLayout>
+
+
+</androidx.cardview.widget.CardView>

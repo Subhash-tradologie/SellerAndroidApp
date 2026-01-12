@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layout_RowColor"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:background="@drawable/hover_effect"
+    android:orientation="horizontal"
+    android:padding="5dp">
+
+    <TextView
+        android:id="@+id/txtNegotiationCode"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:layout_weight="1.3"
+        android:gravity="left|top"
+        android:padding="1dp"
+        android:includeFontPadding="false"
+        android:text="Negotiation Code"
+        android:textSize="@dimen/textsize_medium"
+        android:textColor="@color/black" />
+
+    <TextView
+        android:id="@+id/txtNegotiationStatus"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:layout_weight="1"
+        android:gravity="left|top"
+        android:padding="1dp"
+        android:includeFontPadding="false"
+        android:textColor="@color/red"
+        android:textSize="@dimen/textsize_medium"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="left"
+        android:orientation="horizontal">
+
+        <com.tradologie.seller.timer.CountdownView
+            android:id="@+id/cv_countdownView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="right"
+            android:background="@drawable/sel_btn"
+            android:padding="3dp"
+            app:isShowHour="true"
+            app:isShowMinute="true"
+            app:isShowSecond="true"
+            android:includeFontPadding="false"
+            app:suffixGravity="center"
+            app:suffixTextColor="#000000"
+            app:suffixTextSize="15sp"
+            app:timeTextColor="#000000"
+            app:timeTextSize="17sp" />
+    </LinearLayout>
+</LinearLayout>

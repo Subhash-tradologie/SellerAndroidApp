@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.tradologie.seller">
+
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+    <uses-permission android:name="android.permission.AUTHENTICATE_ACCOUNTS" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.CAMERA"/>
+
+    <supports-screens android:smallScreens="true" />
+    <supports-screens android:normalScreens="true" />
+    <supports-screens android:largeScreens="true" />
+    <supports-screens android:anyDensity="true" />
+    <supports-screens
+        android:anyDensity="true"
+        android:resizeable="true" />
+
+    <application
+        tools:replace="android:allowBackup,android:label,android:icon"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        android:name=".activity.STrado_GATracker">
+
+    <activity
+            android:name=".activity.STrado_Splash"
+        android:exported="true"
+        android:screenOrientation="portrait"
+            android:theme="@style/Theme.Trado.NoTitle">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data
+                    android:host="aftest.com"
+                    android:scheme="http" />
+                <!-- AppsFlyer:  to test this deep link, navigate to "http://app.appsflyer.com/android.appsflyer.sampleapp?pid=Blog&af_dp=http%3A%2F%2Faftest.com&af_force_dp=true" (make sure to change the package name in the path!) -->
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".activity.STrado_LoginSplash"
+            android:screenOrientation="portrait"
+            tools:ignore="Instantiatable" />
+        <activity
+            android:name=".activity.STrado_Login"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".activity.STrado_Dashboard"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.STradoNegotiationList"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".activity.STrado_AuctionLive"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".activity.STrado_AuctionAcceptance"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".activity.STrado_Payment"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.Strado_Settings"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.STrado_Counter_Offer"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".activity.MPSActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name="com.atom.mobilepaymentsdk.PayActivity"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.STrado_InvoiceList"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".activity.STrado_InvoiceBillingDispatch"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".activity.STrado_OrderHistory"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".activity.STrado_NetworkError"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.STrado_AboutTradologie"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.STrado_PrivacyPolicy"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.STrado_ContactTradologie"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.STrado_AccountDetails"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.STrado_AuctionView"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".activity.STrado_TermsOfUse"
+            android:screenOrientation="portrait" />
+
+        <activity android:name=".activity.STrado_SendMobile"
+            android:screenOrientation="portrait"/>
+
+        <service
+            android:name=".serviceonlinereceiver.MyFirebaseMessagingService"
+            android:enabled="true"
+            android:exported="true"
+            android:stopWithTask="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+
+        <!-- Add the following meta-data for devices running Google Play service. -->
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+
+        <!--
+           &lt;!&ndash; Enable background dispatching to improve delivery on non-Google Play devices &ndash;&gt;
+           <receiver
+               android:name="com.google.android.gms.analytics.AnalyticsReceiver"
+               android:enabled="true">
+               <intent-filter>
+                   <action android:name="com.google.android.gms.analytics.ANALYTICS_DISPATCH" />
+               </intent-filter>
+           </receiver>
+
+           <service
+               android:name="com.google.android.gms.analytics.AnalyticsService"
+               android:enabled="true"
+               android:exported="false" />
+
+           &lt;!&ndash; Enable Google Play Store Campaign reports &ndash;&gt;
+           <receiver
+               android:name="com.google.android.gms.analytics.CampaignTrackingReceiver"
+               android:enabled="true"
+               android:exported="true">
+               <intent-filter>
+                   <action android:name="com.android.vending.INSTALL_REFERRER" />
+               </intent-filter>
+           </receiver>
+
+           <service
+               android:name="com.google.android.gms.analytics.CampaignTrackingService"
+               android:enabled="true" />
+        -->
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths" />
+        </provider>
+
+        <provider
+            android:name=".localstorage.LocalStorageProvider"
+            android:authorities="com.tradologie.seller.localstorage.documents"
+            android:enabled="@bool/use_provider"
+            android:exported="true"
+            android:grantUriPermissions="true"
+            android:permission="android.permission.MANAGE_DOCUMENTS">
+            <intent-filter>
+                <action android:name="android.content.action.DOCUMENTS_PROVIDER" />
+            </intent-filter>
+        </provider>
+
+        <!-- App Flyer Receiver -->
+
+        <receiver
+            android:name="com.appsflyer.MultipleInstallBroadcastReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.android.vending.INSTALL_REFERRER" />
+            </intent-filter>
+        </receiver>
+
+        <activity
+            android:name=".activity.STrado_ChooseAccount"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.STrado_Register"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".activity.My_Accounts"
+            android:screenOrientation="portrait" />
+
+        <service
+            android:name=".utils.Document_Download_Service"
+            android:enabled="true" />
+
+        <activity
+            android:name=".utils.Document_Download_Manager_Alert"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <!-- Facebook -->
+        <provider
+            android:name="com.facebook.FacebookContentProvider"
+            android:authorities="com.facebook.app.FacebookContentProvider198256277637634"
+            android:exported="true" />
+
+        <meta-data
+            android:name="com.facebook.sdk.ApplicationId"
+            android:value="@string/facebook_app_id" />
+        <meta-data
+            android:name="com.facebook.sdk.ApplicationName"
+            android:value="@string/app_name" />
+
+        <activity
+            android:name="com.facebook.FacebookActivity"
+            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+            android:label="@string/app_name" />
+        <activity
+            android:name="com.facebook.CustomTabActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data android:scheme="@string/fb_login_protocol_scheme" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".activity.STrado_Notification"
+            android:screenOrientation="portrait"></activity>
+
+        <activity
+            android:name=".activity.STrado_SendEmail"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".activity.STrado_ResendEmail"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".activity.STrado_ResetPassword"
+            android:exported="true"
+            android:launchMode="singleInstance"
+            android:screenOrientation="portrait">
+
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data
+                    android:host="tradologie.com"
+                    android:pathPrefix="//ForgotPassword"
+                    android:scheme="http" />
+
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layoutOrderRow"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:minHeight="40dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="2dp">
+
+    <TextView
+        android:id="@+id/txtSNo"
+        android:layout_width="50dp"
+        android:layout_height="wrap_content"
+        android:gravity="center|left"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="Sno"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_xsmall" />
+
+    <TextView
+        android:id="@+id/txtAuctionCode"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.3"
+        android:background="@drawable/hover"
+        android:gravity="center|left"
+        android:includeFontPadding="false"
+        android:padding="4dp"
+        android:text="Negotiation"
+        android:textColor="@color/white"
+        android:textSize="@dimen/textsize_xsmall" />
+
+    <TextView
+        android:id="@+id/txtPONo"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.3"
+        android:gravity="center|left"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="PO No."
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_xsmall" />
+
+    <TextView
+        android:id="@+id/txtOrderStatus"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="2dp"
+        android:layout_weight="1.3"
+        android:background="@drawable/hover"
+        android:gravity="center|left"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="Order \nStatus"
+        android:textColor="@color/white"
+        android:textSize="@dimen/textsize_xsmall" />
+
+
+    <TextView
+        android:id="@+id/txtOrderQty"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="2dp"
+        android:layout_weight="0.7"
+        android:gravity="center|left"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="Min\nQty"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_xsmall" />
+
+    <TextView
+        android:id="@+id/txtDeliveryDate"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="2dp"
+        android:layout_weight="1"
+        android:gravity="center|left"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="Delivery Last\nDate"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_xsmall" />
+
+    <TextView
+        android:id="@+id/txtStartDate"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="2dp"
+        android:layout_weight="1"
+        android:gravity="center|left"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="Start \nDate"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_xsmall" />
+
+    <TextView
+        android:id="@+id/txtEndDate"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="2dp"
+        android:layout_weight="1"
+        android:gravity="center|left"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="End \nDate"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_xsmall" />
+
+</LinearLayout>

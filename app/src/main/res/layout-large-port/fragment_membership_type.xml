@@ -1,0 +1,313 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <com.tradologie.seller.utils.CustomSwipeRefresh
+        android:id="@+id/swipeRefreshLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.core.widget.NestedScrollView
+ xmlns:android="http://schemas.android.com/apk/res/android"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            android:scrollbars="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@color/colorAccent"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="170dp"
+                                android:layout_height="50dp"
+                                android:fontFamily="@font/opensans_regular"
+                                android:padding="3dp"
+                                android:text="Plan"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/textsize_xsmall"
+                                android:textStyle="bold" />
+
+
+                            <TextView
+                                android:layout_width="120dp"
+                                android:layout_height="50dp"
+                                android:fontFamily="@font/opensans_regular"
+                                android:padding="3dp"
+                                android:text="Membership fee (INR)"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/textsize_xsmall"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="120dp"
+                                android:layout_height="50dp"
+                                android:fontFamily="@font/opensans_regular"
+                                android:padding="3dp"
+                                android:text="Participation fee (INR)"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/textsize_xsmall"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="120dp"
+                                android:layout_height="50dp"
+                                android:fontFamily="@font/opensans_regular"
+                                android:padding="3dp"
+                                android:text="No. of free Participation"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/textsize_xsmall"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="150dp"
+                                android:layout_height="50dp"
+                                android:fontFamily="@font/opensans_regular"
+                                android:padding="3dp"
+                                android:text="Email marketing to Buyers"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/textsize_xsmall"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="120dp"
+                                android:layout_height="50dp"
+                                android:fontFamily="@font/opensans_regular"
+                                android:padding="3dp"
+                                android:text="Commission"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/textsize_xsmall"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="120dp"
+                                android:layout_height="50dp"
+                                android:fontFamily="@font/opensans_regular"
+                                android:padding="3dp"
+                                android:text="E-Brochure"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/textsize_xsmall"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="120dp"
+                                android:layout_height="50dp"
+                                android:fontFamily="@font/opensans_regular"
+                                android:padding="3dp"
+                                android:text="Microsite"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/textsize_xsmall"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="130dp"
+                                android:layout_height="50dp"
+                                android:fontFamily="@font/opensans_regular"
+                                android:padding="3dp"
+                                android:text="Advertisement"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/textsize_xsmall"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/rvMembership"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:nestedScrollingEnabled="false"
+                            android:overScrollMode="never">
+
+
+                        </androidx.recyclerview.widget.RecyclerView>
+
+                    </LinearLayout>
+
+
+                </HorizontalScrollView>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@color/shadoweffect" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="60dp"
+                    android:layout_marginStart="60dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/shadow_corner_orange"
+                    android:orientation="vertical"
+                    android:padding="15dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/opensans_regular"
+                                android:inputType="number"
+                                android:text="Select Membership Plan"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/textsize_medium" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="2dp"
+                                android:fontFamily="@font/opensans_regular"
+                                android:text="*"
+                                android:textColor="@color/darkred"
+                                android:textSize="@dimen/textsize_medium" />
+
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:background="@drawable/shadow_corner"
+                            android:orientation="vertical"
+                            android:padding="2dp">
+
+                            <androidx.appcompat.widget.AppCompatSpinner
+                                android:id="@+id/spinnerMembership"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_marginRight="5dp"
+                                app:backgroundTint="@color/colorPrimaryDark" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginTop="5dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/opensans_regular"
+                            android:text="Membership Amount (INR) : "
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/textsize_medium"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/membershipAmount"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="5dp"
+                            android:fontFamily="@font/opensans_regular"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/textsize_medium"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+
+                    <Button
+                        android:id="@+id/btnMakePayment"
+                        android:layout_width="250dp"
+                        android:layout_height="45dp"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="20dp"
+                        android:background="@drawable/hover"
+                        android:fontFamily="@font/opensans_regular"
+                        android:gravity="center"
+                        android:text="Submit"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/textsize_medium"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:id="@+id/editProceedPlan"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:gravity="center|center_horizontal"
+                        android:orientation="vertical"
+                        android:visibility="gone">
+
+                        <Button
+                            android:id="@+id/btnRenew"
+                            android:layout_width="250dp"
+                            android:layout_height="45dp"
+                            android:layout_gravity="center"
+                            android:background="@drawable/hover"
+                            android:fontFamily="@font/opensans_regular"
+                            android:gravity="center"
+                            android:text="Renew Plan"
+                            android:textAllCaps="false"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/textsize_medium"
+                            android:textStyle="bold" />
+
+                        <Button
+                            android:id="@+id/btnChangePlan"
+                            android:layout_width="250dp"
+                            android:layout_height="45dp"
+                            android:layout_gravity="center"
+                            android:layout_marginTop="20dp"
+                            android:background="@drawable/hover"
+                            android:fontFamily="@font/opensans_regular"
+                            android:gravity="center"
+                            android:text="Change Plan"
+                            android:textAllCaps="false"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/textsize_medium"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@color/shadoweffect" />
+
+                <WebView
+                    android:id="@+id/webOffer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"></WebView>
+            </LinearLayout>
+
+
+        </androidx.core.widget.NestedScrollView
+>
+    </com.tradologie.seller.utils.CustomSwipeRefresh>
+</LinearLayout>

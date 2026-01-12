@@ -1,0 +1,99 @@
+<LinearLayout android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="50dp"
+    android:background="@color/white"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <TextView
+        android:id="@+id/txtSno"
+        android:layout_width="65dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/opensans_regular"
+        android:inputType="number"
+        android:padding="3dp"
+        android:text="S.No."
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_medium"
+         />
+
+    <TextView
+        android:id="@+id/txtAuthorizationName"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/opensans_regular"
+        android:inputType="number"
+        android:padding="3dp"
+        android:text="Authorize Person Name"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_medium"
+         />
+
+
+    <TextView
+        android:id="@+id/txtDesignation"
+        android:layout_width="170dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/opensans_regular"
+        android:inputType="number"
+        android:padding="3dp"
+        android:text="Designation"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_medium"
+         />
+
+
+    <TextView
+        android:id="@+id/txtMobileNo"
+        android:layout_width="170dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/opensans_regular"
+        android:inputType="number"
+        android:padding="3dp"
+        android:text="Mobile Number"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_medium"
+        />
+
+
+    <TextView
+        android:id="@+id/txtEmailId"
+        android:layout_width="170dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/opensans_regular"
+        android:inputType="number"
+        android:padding="3dp"
+        android:text="Email ID"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_medium"
+        />
+
+
+    <LinearLayout
+        android:layout_width="90dp"
+        android:gravity="center_vertical"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:id="@+id/imgIsActive"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:scaleType="centerInside"
+            android:src="@drawable/icon_active" />
+
+        <ImageView
+            android:id="@+id/imgEdit"
+            android:layout_width="35dp"
+            android:padding="2dp"
+            android:layout_height="35dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:scaleType="centerInside"
+            android:src="@drawable/menu_edit" />
+    </LinearLayout>
+
+
+</LinearLayout>

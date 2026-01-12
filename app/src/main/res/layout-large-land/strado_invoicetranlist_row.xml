@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:gravity="center_vertical"
+    android:minHeight="40dp"
+    android:orientation="horizontal"
+    android:padding="2dp">
+
+    <TextView
+        android:id="@+id/txtSnNo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.2"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="S.No"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_xsmall" />
+
+    <TextView
+        android:id="@+id/txtItem"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.5"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="Items"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_xsmall" />
+
+
+    <TextView
+        android:id="@+id/txtRate"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.3"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="Rate"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_xsmall" />
+
+
+    <TextView
+        android:id="@+id/txtOrderQty"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.3"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="Order Qty"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_xsmall" />
+
+    <TextView
+        android:id="@+id/txtBalanceQty"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.3"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="Balance Qty"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_xsmall" />
+
+    <EditText
+        android:id="@+id/editDispatchQty"
+        android:layout_width="0dp"
+        android:layout_height="35dp"
+        android:layout_weight="0.3"
+        android:background="@drawable/roundcorner_grey"
+        android:hint="0"
+        android:imeOptions="flagNoExtractUi"
+        android:includeFontPadding="false"
+        android:inputType="number"
+        android:padding="2dp"
+        android:textSize="@dimen/textsize_xsmall" />
+
+    <TextView
+        android:id="@+id/txtValueCount"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.3"
+        android:includeFontPadding="false"
+        android:padding="2dp"
+        android:text="Qty"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_xsmall" />
+</LinearLayout>

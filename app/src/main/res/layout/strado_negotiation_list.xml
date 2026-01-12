@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+    <include layout="@layout/strado_main_toolbar_title">
+
+    </include>
+
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/progress_wheel_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <com.tradologie.seller.other.ProgressWheel xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/progress_wheel"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center|center_vertical"
+            app:matProg_barColor="@color/colorAccent"
+            app:matProg_progressIndeterminate="true" />
+
+        <TextView
+            android:id="@+id/loadingtext"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:paddingTop="3dp"
+            android:text="@string/pleasewaittext"
+            android:textColor="@drawable/text_selector_listview"
+            android:textSize="@dimen/textsize_xsmall"
+            android:textStyle="bold"
+            android:typeface="sans"
+
+            />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/layoutFilter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/colorAccent"
+        android:orientation="horizontal">
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="2dp"
+            android:layout_weight="1"
+            android:background="@color/colorAccent"
+            android:padding="5dp">
+
+            <Spinner
+                android:id="@+id/spr_filterType"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/white"
+                android:dropDownWidth="fill_parent"
+                android:popupBackground="@color/colorAccent" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="2dp"
+            android:layout_weight="2"
+            android:background="@color/colorAccent"
+            android:padding="5dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center|left"
+                android:gravity="center_vertical"
+                android:background="@drawable/round_white"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:layout_marginTop="7dp"
+                    android:src="@drawable/search_button_normal" />
+
+                <AutoCompleteTextView
+                    android:id="@+id/searchSupplier"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginRight="30dp"
+                    android:backgroundTint="@color/white"
+                    android:ellipsize="end"
+                    android:focusable="true"
+                    android:hint="@string/search"
+                    android:imeOptions="flagNoExtractUi|actionDone"
+                    android:inputType="text|textAutoComplete"
+                    android:minHeight="?attr/actionBarSize"
+                    android:singleLine="true"
+                    android:textColor="@color/white"
+                    android:textColorHint="@color/white"
+                    android:textCursorDrawable="@drawable/color_cursor_white"
+                    android:textSize="16sp"></AutoCompleteTextView>
+
+
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/textClear"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="10dp"
+                android:background="?attr/selectableItemBackground"
+                android:padding="5dp"
+                android:src="@drawable/cancel_icon"
+                android:visibility="gone" />
+        </RelativeLayout>
+
+    </LinearLayout>
+
+    <com.tradologie.seller.utils.CustomSwipeRefresh
+        android:id="@+id/swipeRefreshLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:id="@+id/nodatatextlayout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/white"
+                android:visibility="gone">
+
+                <RelativeLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true">
+
+                    <ImageView
+                        android:id="@+id/imageView4"
+                        android:layout_width="180dp"
+                        android:layout_height="180dp"
+                        android:adjustViewBounds="true"
+                        android:src="@drawable/norecordfound" />
+
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_alignEnd="@+id/imageView4"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignRight="@+id/imageView4"
+                        android:layout_marginEnd="15dp"
+                        android:layout_marginRight="12dp"
+                        android:layout_marginTop="45dp"
+                        android:background="@drawable/circle_primary"
+                        android:fontFamily="@font/opensans_regular"
+                        android:gravity="center"
+                        android:text="0"
+                        android:textColor="@color/white"
+                        android:textSize="25dp"
+                        android:textStyle="bold" />
+                </RelativeLayout>
+
+
+            </RelativeLayout>
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scrollbars="vertical">
+
+                <LinearLayout
+                    android:id="@+id/layout_NegotiationHeader"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/colorAccent"
+                        android:orientation="horizontal"
+                        android:padding="2dp">
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/opensans_regular"
+                            android:gravity="center|top"
+                            android:includeFontPadding="false"
+                            android:text="Negotiation\nNo."
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/textsize_small" />
+
+                        <TextView
+                            android:layout_width="140dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="2dp"
+                            android:fontFamily="@font/opensans_regular"
+                            android:gravity="center"
+                            android:includeFontPadding="false"
+                            android:padding="1dp"
+                            android:text="Negotiation\nName"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/textsize_small" />
+
+                        <TextView
+                            android:layout_width="170dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="2dp"
+                            android:fontFamily="@font/opensans_regular"
+                            android:gravity="center"
+                            android:includeFontPadding="false"
+                            android:padding="1dp"
+                            android:text="Order\nStatus"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/textsize_small" />
+
+                        <TextView
+                            android:id="@+id/txtStartdDate"
+                            android:layout_width="130dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="2dp"
+                            android:fontFamily="@font/opensans_regular"
+                            android:gravity="center"
+                            android:includeFontPadding="false"
+                            android:padding="1dp"
+                            android:text="Start\nDate"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/textsize_small" />
+
+                        <TextView
+                            android:id="@+id/txtEndDate"
+                            android:layout_width="130dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="2dp"
+                            android:fontFamily="@font/opensans_regular"
+                            android:gravity="center"
+                            android:includeFontPadding="false"
+                            android:padding="1dp"
+                            android:text="End\nDate"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/textsize_small" />
+
+                        <TextView
+                            android:id="@+id/txtPreferedDate"
+                            android:layout_width="130dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="2dp"
+                            android:fontFamily="@font/opensans_regular"
+                            android:gravity="center"
+                            android:includeFontPadding="false"
+                            android:padding="1dp"
+                            android:text="Prefered\nDate"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/textsize_small" />
+
+                        <TextView
+                            android:layout_width="80dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="2dp"
+                            android:fontFamily="@font/opensans_regular"
+                            android:gravity="center"
+                            android:includeFontPadding="false"
+                            android:padding="1dp"
+                            android:text="Enquiry\nStatus"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/textsize_small" />
+
+                        <TextView
+                            android:layout_width="80dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="2dp"
+                            android:fontFamily="@font/opensans_regular"
+                            android:gravity="center"
+                            android:includeFontPadding="false"
+                            android:padding="1dp"
+                            android:text="Total\nQty"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/textsize_small" />
+
+                        <TextView
+                            android:layout_width="80dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="2dp"
+                            android:fontFamily="@font/opensans_regular"
+                            android:gravity="center"
+                            android:includeFontPadding="false"
+                            android:padding="1dp"
+                            android:text="Min\nQty"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/textsize_small" />
+
+                        <TextView
+                            android:layout_width="80dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="2dp"
+                            android:fontFamily="@font/opensans_regular"
+                            android:gravity="center"
+                            android:includeFontPadding="false"
+                            android:padding="1dp"
+                            android:text="Participate\nQuantity"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/textsize_small" />
+
+                        <TextView
+                            android:layout_width="130dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="2dp"
+                            android:fontFamily="@font/opensans_regular"
+                            android:gravity="center"
+                            android:includeFontPadding="false"
+                            android:padding="1dp"
+                            android:text="Last Date\nof Delivery"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/textsize_small" />
+
+                    </LinearLayout>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/negotiationList"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:visibility="gone" />
+                </LinearLayout>
+            </HorizontalScrollView>
+        </LinearLayout>
+
+    </com.tradologie.seller.utils.CustomSwipeRefresh>
+
+
+</LinearLayout>

@@ -1,0 +1,63 @@
+{
+  "project_info": {
+    "project_number": "524724703012",
+    "firebase_url": "https://tradologie-seller.firebaseio.com",
+    "project_id": "tradologie-seller",
+    "storage_bucket": "tradologie-seller.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:524724703012:android:1e150409094dffb2",
+        "android_client_info": {
+          "package_name": "com.tradologie.seller"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "524724703012-orabhj76v6o95o8e6gp108leb9s7k717.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tradologie.seller",
+            "certificate_hash": "5e9bb6fe160417f76386084a4c00118a6b7b8397"
+          }
+        },
+        {
+          "client_id": "524724703012-l82o0s9c2i19bgq1ubo6f721q1l1i9qq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tradologie.seller",
+            "certificate_hash": "614cc66e8444a50821103a05cb6f64785491fc72"
+          }
+        },
+        {
+          "client_id": "524724703012-j0vtrlv9bb6aon1jg1u0gv96g643icgp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDr4b13X0EKuqrjHq_-R-KYrhWraKkGxhU"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 2,
+          "other_platform_oauth_client": [
+            {
+              "client_id": "524724703012-j0vtrlv9bb6aon1jg1u0gv96g643icgp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

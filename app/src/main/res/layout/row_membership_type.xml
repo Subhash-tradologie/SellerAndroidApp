@@ -1,0 +1,107 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layoutRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:id="@+id/plan"
+        android:layout_width="150dp"
+        android:layout_height="40dp"
+        android:fontFamily="@font/opensans_regular"
+        android:padding="3dp"
+        android:text="Plan"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_small"
+         />
+
+
+    <TextView
+        android:id="@+id/membershipFee"
+        android:layout_width="100dp"
+        android:layout_height="40dp"
+        android:fontFamily="@font/opensans_regular"
+        android:padding="3dp"
+        android:text="Membership fee (INR)"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_small"
+         />
+
+    <TextView
+        android:id="@+id/participationFee"
+        android:layout_width="100dp"
+        android:layout_height="40dp"
+        android:fontFamily="@font/opensans_regular"
+        android:padding="3dp"
+        android:text="Participation fee (INR)"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_small"
+         />
+
+    <TextView
+        android:id="@+id/freeParticipation"
+        android:layout_width="100dp"
+        android:layout_height="40dp"
+        android:fontFamily="@font/opensans_regular"
+        android:padding="3dp"
+        android:text="No. of free Participation"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_small"
+         />
+
+    <TextView
+        android:id="@+id/emailMarketing"
+        android:layout_width="130dp"
+        android:layout_height="40dp"
+        android:fontFamily="@font/opensans_regular"
+        android:padding="3dp"
+        android:text="Email marketing to Buyers"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_small"
+         />
+
+    <TextView
+        android:id="@+id/commission"
+        android:layout_width="100dp"
+        android:layout_height="40dp"
+        android:fontFamily="@font/opensans_regular"
+        android:padding="3dp"
+        android:text="Commission"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_small"
+         />
+
+    <TextView
+        android:id="@+id/eBrochure"
+        android:layout_width="100dp"
+        android:layout_height="40dp"
+        android:fontFamily="@font/opensans_regular"
+        android:padding="3dp"
+        android:text="E-Brochure"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_small"
+         />
+
+    <TextView
+        android:id="@+id/microsite"
+        android:layout_width="100dp"
+        android:layout_height="40dp"
+        android:fontFamily="@font/opensans_regular"
+        android:padding="3dp"
+        android:text="Microsite"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_small"
+         />
+
+    <TextView
+        android:id="@+id/advertisment"
+        android:layout_width="110dp"
+        android:layout_height="40dp"
+        android:fontFamily="@font/opensans_regular"
+        android:padding="3dp"
+        android:text="Advertisement"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_small"
+         />
+</LinearLayout>

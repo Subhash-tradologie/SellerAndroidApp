@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+ >
+
+  <!--  <item
+        android:id="@+id/action_login"
+        android:icon="@drawable/ic_person"
+        android:orderInCategory="9999998"
+        app:showAsAction="always"
+        android:title="@string/action_login"/>
+-->
+
+
+
+    <item
+        android:id="@+id/action_call"
+        android:title="@string/action_contact"
+        android:orderInCategory="99999990"
+        android:icon="@drawable/ic_phone_black"
+        app:showAsAction="always" />
+
+</menu>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layoutRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <TextView
+        android:id="@+id/SNO"
+        android:layout_width="45dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp"
+        android:layout_marginTop="6dp"
+        android:fontFamily="@font/opensans_regular"
+        android:inputType="number"
+        android:padding="5dp"
+        android:text="S.No."
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_small" />
+
+    <TextView
+        android:id="@+id/stateName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp"
+        android:layout_marginTop="6dp"
+        android:layout_weight="1"
+        android:fontFamily="@font/opensans_regular"
+        android:inputType="number"
+        android:padding="5dp"
+        android:text="State name"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_small" />
+
+    <TextView
+        android:id="@+id/cityName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp"
+        android:layout_marginTop="6dp"
+        android:layout_weight="1"
+        android:fontFamily="@font/opensans_regular"
+        android:inputType="number"
+        android:padding="5dp"
+        android:text="City Name"
+        android:textColor="@color/black"
+        android:textSize="@dimen/textsize_small" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="0.75"
+        android:gravity="center_vertical|right">
+
+        <ImageView
+            android:id="@+id/imgStatus"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:layout_marginRight="10dp"
+            android:visibility="visible"
+            android:scaleType="centerInside"
+            android:src="@drawable/icon_active" />
+
+        <ImageView
+            android:id="@+id/imgPopup"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginRight="5dp"
+            android:padding="2dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:scaleType="centerInside"
+            android:src="@drawable/nav_threedot" />
+    </LinearLayout>
+
+
+</LinearLayout>

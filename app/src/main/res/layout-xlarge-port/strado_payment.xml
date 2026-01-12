@@ -1,0 +1,746 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+    <include layout="@layout/strado_main_toolbar_title">
+
+    </include>
+
+    <LinearLayout
+        android:id="@+id/progress_wheel_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <com.tradologie.seller.other.ProgressWheel xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/progress_wheel"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_gravity="center|center_vertical"
+            app:matProg_barColor="@color/colorAccent"
+            app:matProg_progressIndeterminate="true" />
+
+        <TextView
+            android:id="@+id/loadingtext"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:paddingTop="3dp"
+            android:text="@string/pleasewaittext"
+            android:textColor="@drawable/text_selector_listview"
+            android:textSize="@dimen/textsize_medium_extra"
+            android:textStyle="bold"
+            android:typeface="sans"/>
+
+    </LinearLayout>
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeRefreshLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.core.widget.NestedScrollView
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="vertical"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/white"
+                android:orientation="vertical"
+                android:padding="5dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/white"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/opensans_regular"
+                        android:includeFontPadding="false"
+                        android:text="@string/negotiationCode"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/textsize_medium_extra" />
+
+                    <TextView
+                        android:id="@+id/negotiationCode"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="2dp"
+                        android:fontFamily="@font/opensans_regular"
+                        android:includeFontPadding="false"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/textsize_medium_extra" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:background="@color/white"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/opensans_regular"
+                        android:includeFontPadding="false"
+                        android:text="@string/negotiationNames"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/textsize_medium_extra" />
+
+                    <TextView
+                        android:id="@+id/negotiationName"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="2dp"
+                        android:fontFamily="@font/opensans_regular"
+                        android:includeFontPadding="false"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/textsize_medium_extra" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/layoutOnline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:background="@color/colorAccent"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:padding="5dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="3dp"
+                        android:fontFamily="@font/opensans_regular"
+                        android:includeFontPadding="false"
+                        android:text="@string/hintOnline"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/textsize_medium_extra"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="right"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/rootTotalAmt"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="right"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:padding="2dp"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/textsize_medium"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/rootCurrencyOnline"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="right"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:padding="2dp"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/textsize_medium"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/suLayoutOnline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:text="Refundable Deposit"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/textsize_medium" />
+
+                        <TextView
+                            android:id="@+id/txtRefundableOnline"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="2dp"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/textsize_medium" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/textView5"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:text="Convenience Fee (Non refundable)"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/textsize_medium" />
+
+                        <TextView
+                            android:id="@+id/txtConvenienceOnline"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="2dp"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/textsize_medium" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:text="Total Charge"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/textsize_medium" />
+
+                        <TextView
+                            android:id="@+id/txtTotalChargeOnline"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="2dp"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/textsize_medium" />
+
+                    </LinearLayout>
+
+                    <CheckBox
+                        android:id="@+id/chkTermAccept"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:autoLink="none"
+                        android:buttonTint="@color/colorAccent"
+                        android:text="I accept the Trade Policy and payment Condition of Tradologie.com"
+                        android:textColor="@color/orangeText" />
+
+                    <Button
+                        android:id="@+id/btnOnlinePayment"
+                        android:layout_width="wrap_content"
+                        android:layout_height="50dp"
+                        android:layout_gravity="right"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/hover"
+                        android:fontFamily="@font/opensans_regular"
+                        android:includeFontPadding="false"
+                        android:text="Payment"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/textsize_medium_extra"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/laoutRootOffline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:background="@color/colorAccent"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical"
+                    android:padding="5dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="3dp"
+                        android:fontFamily="@font/opensans_regular"
+                        android:includeFontPadding="false"
+                        android:text="@string/hintOffOnline"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/textsize_medium_extra"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="right"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/rootTotalAmtOffline"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="right"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:padding="2dp"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/textsize_medium"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/rootCurrencyOffline"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="right"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:padding="2dp"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/textsize_medium"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/sublayoutRootOffline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="1dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:text="Name : "
+                            android:textColor="@color/mdtp_transparent_black"
+                            android:textSize="@dimen/textsize_medium" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:text="Super E Factory Depot Pvt. Ltd."
+                            android:textColor="@color/mdtp_transparent_black"
+                            android:textSize="@dimen/textsize_medium" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="1dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:text="Account Number : "
+                            android:textColor="@color/mdtp_transparent_black"
+                            android:textSize="@dimen/textsize_medium" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:text="4011778910"
+                            android:textColor="@color/mdtp_transparent_black"
+                            android:textSize="@dimen/textsize_medium" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="1dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:text="IFSC code : "
+                            android:textColor="@color/mdtp_transparent_black"
+                            android:textSize="@dimen/textsize_medium" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:text="KKBK0000180"
+                            android:textColor="@color/mdtp_transparent_black"
+                            android:textSize="@dimen/textsize_medium" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="1dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:text="Bank Name : "
+                            android:textColor="@color/mdtp_transparent_black"
+                            android:textSize="@dimen/textsize_medium" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="2dp"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:text="Kotak Mahindra Bank."
+                            android:textColor="@color/mdtp_transparent_black"
+                            android:textSize="@dimen/textsize_medium" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="1dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:text="Branch : "
+                            android:textColor="@color/mdtp_transparent_black"
+                            android:textSize="@dimen/textsize_medium" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="2dp"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:text="Sector 63, Noida"
+                            android:textColor="@color/mdtp_transparent_black"
+                            android:textSize="@dimen/textsize_medium" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:padding="3dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:text="Refundable Deposit"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/textsize_medium" />
+
+                        <TextView
+                            android:id="@+id/txtRefundableDeposit"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="2dp"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/opensans_regular"
+                            android:includeFontPadding="false"
+                            android:text="200.00 (INR)"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/textsize_medium" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="3dp">
+
+                        <!-- <TextView
+                             android:layout_width="0dp"
+                             android:layout_height="wrap_content"
+                             android:layout_weight="1"
+                             android:text="Payment Type"
+                             android:textColor="@color/black"
+                             android:textSize="@dimen/textsize_medium" />-->
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/round_corner">
+
+                            <Spinner
+                                android:id="@+id/spr_PaymentType"
+                                android:layout_width="match_parent"
+                                android:layout_height="50dp"
+                                android:popupBackground="@color/white" />
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="3dp">
+
+                        <!--<TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Cheque / DD / Transaction No."
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/textsize_medium" />-->
+
+                        <EditText
+                            android:id="@+id/editChequeDDNo"
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:background="@drawable/corner_right"
+                            android:fontFamily="@font/opensans_regular"
+                            android:hint="Cheque / DD / Transaction No"
+                            android:includeFontPadding="false"
+                            android:inputType="numberSigned"
+                            android:maxLines="1"
+                            android:textSize="@dimen/textsize_medium_extra" />
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="5dp">
+
+                        <!--<TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Payment Type"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/textsize_medium_extra" />-->
+
+                        <EditText
+                            android:id="@+id/editBankName"
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:background="@drawable/corner_right"
+                            android:fontFamily="@font/opensans_regular"
+                            android:hint="Your Bank Name"
+                            android:includeFontPadding="false"
+                            android:inputType="textCapWords"
+                            android:maxLines="1"
+                            android:textSize="@dimen/textsize_medium_extra" />
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="5dp">
+
+                        <!--<TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Payment Type"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/textsize_medium_extra" />-->
+
+                        <EditText
+                            android:id="@+id/editIFSCCode"
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:background="@drawable/corner_right"
+                            android:fontFamily="@font/opensans_regular"
+                            android:hint="RTGS/NEFT IFSC Code"
+                            android:includeFontPadding="false"
+                            android:inputType="text"
+                            android:maxLines="1"
+                            android:textSize="@dimen/textsize_medium_extra" />
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="5dp">
+
+                        <!--<TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Payment Type"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/textsize_medium_extra" />-->
+
+                        <EditText
+                            android:id="@+id/editRemarks"
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:background="@drawable/corner_right"
+                            android:fontFamily="@font/opensans_regular"
+                            android:hint="Remarks"
+                            android:includeFontPadding="false"
+                            android:inputType="textCapWords"
+                            android:maxLines="1"
+                            android:textSize="@dimen/textsize_medium_extra" />
+
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="5dp"
+                        android:text="Cheque / DD / Transaction Date*" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="2dp">
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center_vertical"
+                            android:layout_weight="1">
+
+                            <LinearLayout
+                                android:id="@+id/layoutDate"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/round_corner"
+                                android:gravity="center_vertical">
+
+                                <TextView
+                                    android:id="@+id/txtChequeDDDate"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="50dp"
+                                    android:fontFamily="@font/opensans_regular"
+                                    android:includeFontPadding="false"
+                                    android:padding="5dp" />
+
+
+                            </LinearLayout>
+
+                            <ImageView
+                                android:id="@+id/imageView"
+                                android:layout_width="30dp"
+                                android:layout_height="30dp"
+                                android:layout_alignParentRight="true"
+                                android:layout_centerInParent="true"
+                                android:layout_marginRight="10dp"
+                                android:layout_marginTop="10dp"
+                                android:src="@drawable/calender" />
+                        </RelativeLayout>
+
+
+                    </LinearLayout>
+
+                    <CheckBox
+                        android:id="@+id/chkOfflineTermAccept"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:autoLink="none"
+                        android:buttonTint="@color/colorAccent"
+                        android:fontFamily="@font/opensans_regular"
+                        android:includeFontPadding="false"
+                        android:text="I accept the Trade Policy and payment Condition of Tradologie.com"
+                        android:textColor="@color/orangeText" />
+
+                    <Button
+                        android:id="@+id/btnOfflinePayment"
+                        android:layout_width="wrap_content"
+                        android:layout_height="50dp"
+                        android:layout_gravity="right"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/hover"
+                        android:fontFamily="@font/opensans_regular"
+                        android:includeFontPadding="false"
+                        android:text="Submit"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/textsize_medium_extra"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView
+>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</LinearLayout>
