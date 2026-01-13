@@ -1,4 +1,4 @@
-package com.tradologie.seller.activity;
+package com.tradologie.supplier.activity;
 
 import android.app.Application;
 import android.content.Context;

@@ -1,4 +1,4 @@
-package com.tradologie.seller;
+package com.tradologie.supplier;
 
 import org.junit.Test;
 

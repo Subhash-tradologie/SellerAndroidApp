@@ -1,4 +1,4 @@
-package com.tradologie.seller.activity;
+package com.tradologie.supplier.activity;
 
 import android.content.Context;
 import android.content.DialogInterface;
@@ -26,21 +26,21 @@ import android.view.View;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import com.tradologie.seller.R;
-import com.tradologie.seller.database.STradoDB;
-import com.tradologie.seller.fragment.Authorized_Person;
-import com.tradologie.seller.fragment.BankDetails;
-import com.tradologie.seller.fragment.BulkRetail;
-import com.tradologie.seller.fragment.CompanyDetails;
-import com.tradologie.seller.fragment.Documents;
-import com.tradologie.seller.fragment.Information;
-import com.tradologie.seller.fragment.LegalDocuments;
-import com.tradologie.seller.fragment.LoginControl;
-import com.tradologie.seller.fragment.MembershipType;
-import com.tradologie.seller.fragment.SellingLocation;
-import com.tradologie.seller.other.InterchangedTab;
-import com.tradologie.seller.other.Utils;
-import com.tradologie.seller.utils.CommonUtils;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.database.STradoDB;
+import com.tradologie.supplier.fragment.Authorized_Person;
+import com.tradologie.supplier.fragment.BankDetails;
+import com.tradologie.supplier.fragment.BulkRetail;
+import com.tradologie.supplier.fragment.CompanyDetails;
+import com.tradologie.supplier.fragment.Documents;
+import com.tradologie.supplier.fragment.Information;
+import com.tradologie.supplier.fragment.LegalDocuments;
+import com.tradologie.supplier.fragment.LoginControl;
+import com.tradologie.supplier.fragment.MembershipType;
+import com.tradologie.supplier.fragment.SellingLocation;
+import com.tradologie.supplier.other.InterchangedTab;
+import com.tradologie.supplier.other.Utils;
+import com.tradologie.supplier.utils.CommonUtils;
 
 import java.util.ArrayList;
 import java.util.List;

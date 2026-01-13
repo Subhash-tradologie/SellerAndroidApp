@@ -1,4 +1,4 @@
-package com.tradologie.seller.timer;
+package com.tradologie.supplier.timer;
 
 /**
  * Dynamic configuration

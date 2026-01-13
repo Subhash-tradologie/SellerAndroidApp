@@ -1,4 +1,4 @@
-package com.tradologie.seller.activity;
+package com.tradologie.supplier.activity;
 
 
 import android.app.AlertDialog;
@@ -42,12 +42,12 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import com.tradologie.seller.R;
-import com.tradologie.seller.database.STradoDB;
-import com.tradologie.seller.fragment.Notification_Dashboard;
-import com.tradologie.seller.interfaces.Information;
-import com.tradologie.seller.interfaces.ItemClickListener;
-import com.tradologie.seller.other.SimpleDividerItemDecoration;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.database.STradoDB;
+import com.tradologie.supplier.fragment.Notification_Dashboard;
+import com.tradologie.supplier.interfaces.Information;
+import com.tradologie.supplier.interfaces.ItemClickListener;
+import com.tradologie.supplier.other.SimpleDividerItemDecoration;
 
 import java.util.ArrayList;
 import java.util.List;

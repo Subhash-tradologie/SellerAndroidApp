@@ -1,4 +1,4 @@
-package com.tradologie.seller.activity;
+package com.tradologie.supplier.activity;
 
 import android.annotation.SuppressLint;
 import android.app.ProgressDialog;
@@ -16,7 +16,7 @@ import android.webkit.WebChromeClient;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 
-import com.tradologie.seller.database.STradoDB;
+import com.tradologie.supplier.database.STradoDB;
 
 public class STrado_AuctionLive extends AppCompatActivity {
     private String loadUrl;

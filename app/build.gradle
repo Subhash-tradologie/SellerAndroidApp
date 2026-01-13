@@ -2,11 +2,11 @@ apply plugin: 'com.android.application'
 apply plugin: 'com.google.gms.google-services'
 
 android {
-    namespace "com.tradologie.seller"
+    namespace "com.tradologie.supplier"
     compileSdk 36
 
     defaultConfig {
-        applicationId "com.tradologie.seller"
+        applicationId "com.tradologie.supplier"
         minSdk 28                 // Must be lower than compileSdk
         targetSdk 35
         versionCode 37

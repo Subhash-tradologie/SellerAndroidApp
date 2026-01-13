@@ -1,4 +1,4 @@
-package com.tradologie.seller.other;
+package com.tradologie.supplier.other;
 
 /**
  * Created by designer3 on 6/27/2017.

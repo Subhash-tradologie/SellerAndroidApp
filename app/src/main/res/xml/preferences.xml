@@ -1,6 +1,6 @@
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <com.tradologie.seller.fragment.UserPreferenceCategory
+    <com.tradologie.supplier.fragment.UserPreferenceCategory
         android:title="About App">
         <Preference
             android:key="applicationmenu"
@@ -18,6 +18,6 @@
             android:key="deviceId"
             android:summary=""
             android:title="Device ID"></Preference>
-    </com.tradologie.seller.fragment.UserPreferenceCategory>
+    </com.tradologie.supplier.fragment.UserPreferenceCategory>
 
 </PreferenceScreen>

@@ -1,4 +1,4 @@
-package com.tradologie.seller.other;
+package com.tradologie.supplier.other;
 
 import android.os.Parcel;
 import android.os.Parcelable;

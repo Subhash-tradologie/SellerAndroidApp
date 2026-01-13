@@ -1,4 +1,4 @@
-package com.tradologie.seller.adapter;
+package com.tradologie.supplier.adapter;
 
 import android.content.Context;
 import androidx.core.content.ContextCompat;
@@ -12,8 +12,8 @@ import android.widget.LinearLayout;
 import android.widget.PopupMenu;
 import android.widget.TextView;
 
-import com.tradologie.seller.R;
-import com.tradologie.seller.other.SellingLocationModel;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.other.SellingLocationModel;
 
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;

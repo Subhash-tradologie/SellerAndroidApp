@@ -1,4 +1,4 @@
-package com.tradologie.seller.activity;
+package com.tradologie.supplier.activity;
 
 import android.app.Activity;
 import android.content.Context;
@@ -20,10 +20,10 @@ import com.atom.mobilepaymentsdk.PayActivity;
 import com.loopj.android.http.AsyncHttpClient;
 import com.loopj.android.http.JsonHttpResponseHandler;
 import com.loopj.android.http.RequestParams;
-import com.tradologie.seller.R;
-import com.tradologie.seller.database.STradoDB;
-import com.tradologie.seller.utils.CommonUtils;
-import com.tradologie.seller.utils.SessionManager;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.database.STradoDB;
+import com.tradologie.supplier.utils.CommonUtils;
+import com.tradologie.supplier.utils.SessionManager;
 
 import cz.msebera.android.httpclient.Header;
 

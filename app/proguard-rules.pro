@@ -35,5 +35,5 @@
 -dontwarn org.w3c.dom.traversal.NodeIterator
 -dontwarn retrofit2.**
 -keep class retrofit2.** { *; }
--keep class com.tradologie.seller.pojo.** { *; }
+-keep class com.tradologie.supplier.pojo.** { *; }
 

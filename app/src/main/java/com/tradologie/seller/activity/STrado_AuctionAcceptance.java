@@ -1,4 +1,4 @@
-package com.tradologie.seller.activity;
+package com.tradologie.supplier.activity;
 
 import android.app.AlertDialog;
 import android.content.Context;
@@ -49,13 +49,13 @@ import android.widget.Toast;
 import com.loopj.android.http.AsyncHttpClient;
 import com.loopj.android.http.JsonHttpResponseHandler;
 import com.loopj.android.http.RequestParams;
-import com.tradologie.seller.R;
-import com.tradologie.seller.adapter.STrado_AuctionItemListAdapter;
-import com.tradologie.seller.database.STradoDB;
-import com.tradologie.seller.other.STrado_AuctionItemListData;
-import com.tradologie.seller.other.Utils;
-import com.tradologie.seller.utils.CommonUtils;
-import com.tradologie.seller.utils.SessionManager;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.adapter.STrado_AuctionItemListAdapter;
+import com.tradologie.supplier.database.STradoDB;
+import com.tradologie.supplier.other.STrado_AuctionItemListData;
+import com.tradologie.supplier.other.Utils;
+import com.tradologie.supplier.utils.CommonUtils;
+import com.tradologie.supplier.utils.SessionManager;
 
 import cz.msebera.android.httpclient.Header;
 import org.json.JSONArray;

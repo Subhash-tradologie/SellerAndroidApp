@@ -1,4 +1,4 @@
-package com.tradologie.seller.adapter;
+package com.tradologie.supplier.adapter;
 
 import android.content.Context;
 import android.graphics.Typeface;
@@ -12,8 +12,8 @@ import android.widget.TextView;
 import com.bumptech.glide.Glide;
 import com.bumptech.glide.load.engine.DiskCacheStrategy;
 import com.bumptech.glide.request.RequestOptions;
-import com.tradologie.seller.R;
-import com.tradologie.seller.other.STrado_AuctionItemListData;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.other.STrado_AuctionItemListData;
 
 import java.util.ArrayList;
 

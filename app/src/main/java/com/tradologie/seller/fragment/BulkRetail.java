@@ -1,4 +1,4 @@
-package com.tradologie.seller.fragment;
+package com.tradologie.supplier.fragment;
 
 import android.app.Activity;
 import android.app.ProgressDialog;
@@ -33,13 +33,13 @@ import android.widget.Toast;
 import com.loopj.android.http.AsyncHttpClient;
 import com.loopj.android.http.JsonHttpResponseHandler;
 import com.loopj.android.http.RequestParams;
-import com.tradologie.seller.R;
-import com.tradologie.seller.adapter.BulkRetailAdapter;
-import com.tradologie.seller.database.STradoDB;
-import com.tradologie.seller.other.BulkRetail_Model;
-import com.tradologie.seller.utils.CustomSwipeRefresh;
-import com.tradologie.seller.utils.DialogUtil;
-import com.tradologie.seller.utils.SessionManager;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.adapter.BulkRetailAdapter;
+import com.tradologie.supplier.database.STradoDB;
+import com.tradologie.supplier.other.BulkRetail_Model;
+import com.tradologie.supplier.utils.CustomSwipeRefresh;
+import com.tradologie.supplier.utils.DialogUtil;
+import com.tradologie.supplier.utils.SessionManager;
 
 import org.json.JSONArray;
 import org.json.JSONException;

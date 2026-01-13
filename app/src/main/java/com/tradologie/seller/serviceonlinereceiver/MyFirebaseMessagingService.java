@@ -1,4 +1,4 @@
-package com.tradologie.seller.serviceonlinereceiver;
+package com.tradologie.supplier.serviceonlinereceiver;
 
 import android.app.Notification;
 import android.app.NotificationChannel;
@@ -23,8 +23,8 @@ import android.util.Patterns;
 
 import com.google.firebase.messaging.FirebaseMessagingService;
 import com.google.firebase.messaging.RemoteMessage;
-import com.tradologie.seller.R;
-import com.tradologie.seller.activity.STrado_Splash;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.activity.STrado_Splash;
 
 import java.io.IOException;
 import java.io.InputStream;

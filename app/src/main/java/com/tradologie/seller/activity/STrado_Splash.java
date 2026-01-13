@@ -1,4 +1,4 @@
-package com.tradologie.seller.activity;
+package com.tradologie.supplier.activity;
 
 import android.content.Intent;
 import android.os.Build;
@@ -15,9 +15,9 @@ import androidx.appcompat.app.AppCompatActivity;
 import com.appsflyer.AppsFlyerLib;
 import com.google.firebase.analytics.FirebaseAnalytics;
 import com.google.firebase.messaging.FirebaseMessaging;
-import com.tradologie.seller.R;
+import com.tradologie.supplier.R;
 import com.appsflyer.AppsFlyerConversionListener;
-import com.tradologie.seller.utils.CommonUtils;
+import com.tradologie.supplier.utils.CommonUtils;
 
 import java.util.Map;
 

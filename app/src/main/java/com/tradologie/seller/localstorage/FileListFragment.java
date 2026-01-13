@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.tradologie.seller.localstorage;
+package com.tradologie.supplier.localstorage;
 
 import android.app.Activity;
 import android.os.Bundle;
@@ -26,7 +26,7 @@ import androidx.loader.content.Loader;
 import android.view.View;
 import android.widget.ListView;
 
-import com.tradologie.seller.R;
+import com.tradologie.supplier.R;
 
 import java.io.File;
 import java.util.List;

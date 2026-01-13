@@ -1,4 +1,4 @@
-package com.tradologie.seller.adapter;
+package com.tradologie.supplier.adapter;
 
 import android.content.Context;
 import android.content.Intent;
@@ -10,9 +10,9 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.TextView;
 
-import com.tradologie.seller.R;
-import com.tradologie.seller.activity.STrado_Counter_Offer;
-import com.tradologie.seller.other.STrado_NotificationOrderStatusDataSet;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.activity.STrado_Counter_Offer;
+import com.tradologie.supplier.other.STrado_NotificationOrderStatusDataSet;
 
 import java.text.DateFormat;
 import java.text.SimpleDateFormat;

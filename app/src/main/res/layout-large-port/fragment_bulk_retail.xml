@@ -6,7 +6,7 @@
     android:background="@color/white"
     android:orientation="vertical">
 
-    <com.tradologie.seller.utils.CustomSwipeRefresh
+    <com.tradologie.supplier.utils.CustomSwipeRefresh
         android:id="@+id/swipeRefreshLayout"
         android:layout_width="match_parent"
         android:layout_height="match_parent">
@@ -750,6 +750,6 @@
 
         </androidx.core.widget.NestedScrollView
 >
-    </com.tradologie.seller.utils.CustomSwipeRefresh>
+    </com.tradologie.supplier.utils.CustomSwipeRefresh>
 </LinearLayout>
 

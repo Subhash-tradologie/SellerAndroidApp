@@ -1,4 +1,4 @@
-package com.tradologie.seller.activity;
+package com.tradologie.supplier.activity;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -12,9 +12,9 @@ import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
-import com.tradologie.seller.R;
-import com.tradologie.seller.interfaces.Information;
-import com.tradologie.seller.interfaces.ItemClickListener;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.interfaces.Information;
+import com.tradologie.supplier.interfaces.ItemClickListener;
 
 import java.util.Arrays;
 import java.util.Collections;

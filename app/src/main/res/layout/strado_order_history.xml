@@ -15,7 +15,7 @@
         android:orientation="vertical"
         android:visibility="visible">
 
-        <com.tradologie.seller.other.ProgressWheel xmlns:app="http://schemas.android.com/apk/res-auto"
+        <com.tradologie.supplier.other.ProgressWheel xmlns:app="http://schemas.android.com/apk/res-auto"
             android:id="@+id/progress_wheel"
             android:layout_width="40dp"
             android:layout_height="40dp"
@@ -119,7 +119,7 @@
 
     </LinearLayout>
 
-    <com.tradologie.seller.utils.CustomSwipeRefresh
+    <com.tradologie.supplier.utils.CustomSwipeRefresh
         android:id="@+id/swipeRefreshLayout"
         android:layout_width="match_parent"
         android:layout_height="match_parent">
@@ -292,7 +292,7 @@
             </HorizontalScrollView>
         </LinearLayout>
 
-    </com.tradologie.seller.utils.CustomSwipeRefresh>
+    </com.tradologie.supplier.utils.CustomSwipeRefresh>
 
 
 </LinearLayout>

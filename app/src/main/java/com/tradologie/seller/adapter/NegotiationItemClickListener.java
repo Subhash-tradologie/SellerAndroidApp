@@ -1,4 +1,4 @@
-package com.tradologie.seller.adapter;
+package com.tradologie.supplier.adapter;
 /**
  * Created by
  * Giga Soft Systems Pvt. Ltd.

@@ -1,4 +1,4 @@
-package com.tradologie.seller.other;
+package com.tradologie.supplier.other;
 
 /**
  * Created by android on 09/05/18.

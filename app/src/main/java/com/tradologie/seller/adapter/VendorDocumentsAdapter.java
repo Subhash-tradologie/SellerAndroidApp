@@ -1,4 +1,4 @@
-package com.tradologie.seller.adapter;
+package com.tradologie.supplier.adapter;
 
 import android.app.Activity;
 import android.content.Context;
@@ -18,12 +18,12 @@ import android.widget.Toast;
 import com.loopj.android.http.AsyncHttpClient;
 import com.loopj.android.http.JsonHttpResponseHandler;
 import com.loopj.android.http.RequestParams;
-import com.tradologie.seller.R;
-import com.tradologie.seller.activity.My_Accounts;
-import com.tradologie.seller.database.STradoDB;
-import com.tradologie.seller.other.VendorDocument_Upload;
-import com.tradologie.seller.other.Vendor_Documents;
-import com.tradologie.seller.utils.SessionManager;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.activity.My_Accounts;
+import com.tradologie.supplier.database.STradoDB;
+import com.tradologie.supplier.other.VendorDocument_Upload;
+import com.tradologie.supplier.other.Vendor_Documents;
+import com.tradologie.supplier.utils.SessionManager;
 
 import cz.msebera.android.httpclient.Header;
 import org.json.JSONException;

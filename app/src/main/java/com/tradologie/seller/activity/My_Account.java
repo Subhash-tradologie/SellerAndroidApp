@@ -1,4 +1,4 @@
-package com.tradologie.seller.activity;
+package com.tradologie.supplier.activity;
 
 import android.os.Build;
 import android.os.Bundle;
@@ -10,9 +10,9 @@ import androidx.appcompat.widget.Toolbar;
 import androidx.viewpager.widget.ViewPager;
 
 import com.google.android.material.tabs.TabLayout;
-import com.tradologie.seller.R;
-import com.tradologie.seller.adapter.PagerAdapter;
-import com.tradologie.seller.utils.CommonUtils;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.adapter.PagerAdapter;
+import com.tradologie.supplier.utils.CommonUtils;
 
 public class My_Account extends AppCompatActivity {
 

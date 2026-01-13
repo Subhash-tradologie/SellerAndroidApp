@@ -41,7 +41,7 @@
         android:gravity="left"
         android:orientation="horizontal">
 
-        <com.tradologie.seller.timer.CountdownView
+        <com.tradologie.supplier.timer.CountdownView
             android:id="@+id/cv_countdownView"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

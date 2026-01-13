@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    package="com.tradologie.seller">
+    package="com.tradologie.supplier">
 
 
     <uses-feature
@@ -190,7 +190,7 @@
 
         <provider
             android:name=".localstorage.LocalStorageProvider"
-            android:authorities="com.tradologie.seller.localstorage.documents"
+            android:authorities="com.tradologie.supplier.localstorage.documents"
             android:enabled="@bool/use_provider"
             android:exported="true"
             android:grantUriPermissions="true"

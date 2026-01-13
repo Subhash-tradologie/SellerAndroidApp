@@ -1,4 +1,4 @@
-package com.tradologie.seller.adapter;
+package com.tradologie.supplier.adapter;
 
 import android.content.Context;
 import android.content.Intent;
@@ -13,14 +13,14 @@ import android.view.ViewGroup;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
-import com.tradologie.seller.R;
-import com.tradologie.seller.activity.STrado_AuctionAcceptance;
-import com.tradologie.seller.activity.STrado_AuctionLive;
-import com.tradologie.seller.activity.STrado_Dashboard;
-import com.tradologie.seller.activity.STrado_Payment;
-import com.tradologie.seller.database.STradoDB;
-import com.tradologie.seller.other.STrado_LiveNotificationDataSet;
-import com.tradologie.seller.timer.CountdownView;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.activity.STrado_AuctionAcceptance;
+import com.tradologie.supplier.activity.STrado_AuctionLive;
+import com.tradologie.supplier.activity.STrado_Dashboard;
+import com.tradologie.supplier.activity.STrado_Payment;
+import com.tradologie.supplier.database.STradoDB;
+import com.tradologie.supplier.other.STrado_LiveNotificationDataSet;
+import com.tradologie.supplier.timer.CountdownView;
 
 import java.util.Arrays;
 import java.util.List;

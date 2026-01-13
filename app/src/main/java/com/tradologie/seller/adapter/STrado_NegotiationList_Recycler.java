@@ -1,4 +1,4 @@
-package com.tradologie.seller.adapter;
+package com.tradologie.supplier.adapter;
 
 import android.content.Context;
 import android.content.Intent;
@@ -13,9 +13,9 @@ import android.view.ViewGroup;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
-import com.tradologie.seller.R;
-import com.tradologie.seller.activity.STrado_AuctionView;
-import com.tradologie.seller.other.STrado_NegotiationListData;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.activity.STrado_AuctionView;
+import com.tradologie.supplier.other.STrado_NegotiationListData;
 
 import java.text.DateFormat;
 import java.text.SimpleDateFormat;

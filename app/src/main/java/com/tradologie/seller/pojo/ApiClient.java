@@ -1,4 +1,4 @@
-package com.tradologie.seller.pojo;
+package com.tradologie.supplier.pojo;
 
 import retrofit2.Retrofit;
 import retrofit2.converter.gson.GsonConverterFactory;

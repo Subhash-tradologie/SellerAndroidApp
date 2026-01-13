@@ -4,7 +4,7 @@
     "type": "APK",
     "kind": "Directory"
   },
-  "applicationId": "com.tradologie.seller",
+  "applicationId": "com.tradologie.supplier",
   "variantName": "release",
   "elements": [
     {

@@ -1,5 +1,5 @@
 
-package com.tradologie.seller.pojo;
+package com.tradologie.supplier.pojo;
 
 import com.google.gson.annotations.Expose;
 import com.google.gson.annotations.SerializedName;

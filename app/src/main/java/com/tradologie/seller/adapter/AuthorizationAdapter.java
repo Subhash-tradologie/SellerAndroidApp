@@ -1,4 +1,4 @@
-package com.tradologie.seller.adapter;
+package com.tradologie.supplier.adapter;
 
 import android.content.Context;
 import androidx.core.content.ContextCompat;
@@ -10,8 +10,8 @@ import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
-import com.tradologie.seller.R;
-import com.tradologie.seller.other.AuthorizationModel;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.other.AuthorizationModel;
 
 import java.util.ArrayList;
 

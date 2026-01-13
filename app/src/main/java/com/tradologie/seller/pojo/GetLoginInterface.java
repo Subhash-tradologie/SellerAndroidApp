@@ -1,6 +1,6 @@
-package com.tradologie.seller.pojo;
+package com.tradologie.supplier.pojo;
 
-import com.tradologie.seller.pojo.Result;
+import com.tradologie.supplier.pojo.Result;
 
 import retrofit2.Call;
 import retrofit2.http.Field;

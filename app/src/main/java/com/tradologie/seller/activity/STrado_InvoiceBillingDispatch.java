@@ -1,4 +1,4 @@
-package com.tradologie.seller.activity;
+package com.tradologie.supplier.activity;
 
 import android.app.AlertDialog;
 import android.app.PendingIntent;
@@ -35,22 +35,22 @@ import android.widget.Toast;
 import com.loopj.android.http.AsyncHttpClient;
 import com.loopj.android.http.JsonHttpResponseHandler;
 import com.loopj.android.http.RequestParams;
-import com.tradologie.seller.R;
-import com.tradologie.seller.adapter.STrado_InvoiceProofDeliveryRecycler;
-import com.tradologie.seller.adapter.STrado_InvoiceTranListRecycler;
-import com.tradologie.seller.database.STradoDB;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.adapter.STrado_InvoiceProofDeliveryRecycler;
+import com.tradologie.supplier.adapter.STrado_InvoiceTranListRecycler;
+import com.tradologie.supplier.database.STradoDB;
 
-import com.tradologie.seller.localstorage.FileUtils;
-import com.tradologie.seller.other.DeleteProofDocument;
-import com.tradologie.seller.other.SimpleDividerItemDecoration;
-import com.tradologie.seller.other.TradoDispatchQty;
-import com.tradologie.seller.other.Trado_AuctionOrderNoData;
-import com.tradologie.seller.other.Trado_InvoiceTranData;
-import com.tradologie.seller.other.Trado_ProofDeliveryData;
-import com.tradologie.seller.other.Utils;
-import com.tradologie.seller.utils.CommonUtils;
-import com.tradologie.seller.utils.SessionManager;
-import com.tradologie.seller.utils.Utility;
+import com.tradologie.supplier.localstorage.FileUtils;
+import com.tradologie.supplier.other.DeleteProofDocument;
+import com.tradologie.supplier.other.SimpleDividerItemDecoration;
+import com.tradologie.supplier.other.TradoDispatchQty;
+import com.tradologie.supplier.other.Trado_AuctionOrderNoData;
+import com.tradologie.supplier.other.Trado_InvoiceTranData;
+import com.tradologie.supplier.other.Trado_ProofDeliveryData;
+import com.tradologie.supplier.other.Utils;
+import com.tradologie.supplier.utils.CommonUtils;
+import com.tradologie.supplier.utils.SessionManager;
+import com.tradologie.supplier.utils.Utility;
 import com.wdullaer.materialdatetimepicker.date.DatePickerDialog;
 
 import net.gotev.uploadservice.data.UploadInfo;

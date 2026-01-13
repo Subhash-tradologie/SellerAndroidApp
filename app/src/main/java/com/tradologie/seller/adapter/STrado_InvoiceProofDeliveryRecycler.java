@@ -1,4 +1,4 @@
-package com.tradologie.seller.adapter;
+package com.tradologie.supplier.adapter;
 
 import android.content.Context;
 import android.content.Intent;
@@ -11,9 +11,9 @@ import android.view.ViewGroup;
 import android.widget.ImageView;
 import android.widget.TextView;
 
-import com.tradologie.seller.R;
-import com.tradologie.seller.other.DeleteProofDocument;
-import com.tradologie.seller.other.Trado_ProofDeliveryData;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.other.DeleteProofDocument;
+import com.tradologie.supplier.other.Trado_ProofDeliveryData;
 
 import java.text.DateFormat;
 import java.text.SimpleDateFormat;

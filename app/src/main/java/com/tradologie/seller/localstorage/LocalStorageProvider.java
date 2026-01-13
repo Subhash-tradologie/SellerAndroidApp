@@ -1,5 +1,5 @@
 
-package com.tradologie.seller.localstorage;
+package com.tradologie.supplier.localstorage;
 
 import android.content.res.AssetFileDescriptor;
 import android.database.Cursor;
@@ -16,7 +16,7 @@ import android.provider.DocumentsProvider;
 import android.util.Log;
 import android.webkit.MimeTypeMap;
 
-import com.tradologie.seller.R;
+import com.tradologie.supplier.R;
 
 import java.io.File;
 import java.io.FileNotFoundException;
@@ -25,7 +25,7 @@ import java.io.IOException;
 
 public class LocalStorageProvider extends DocumentsProvider {
 
-    public static final String AUTHORITY = "com.tradologie.seller.localstorage.documents";
+    public static final String AUTHORITY = "com.tradologie.supplier.localstorage.documents";
 
     /**
      * Default root projection: everything but Root.COLUMN_MIME_TYPES

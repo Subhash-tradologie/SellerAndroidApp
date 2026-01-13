@@ -5,8 +5,8 @@
 
     <bool name="ga_autoActivityTracking">true</bool>
 
-    <screenName name="com.google.android.gms.analytics.samples.mobileplayground.ScreenviewFragment">Tradologie Seller ScreenViewScreen</screenName>
-    <screenName name="com.google.android.gms.analytics.samples.mobileplayground.EcommerceFragment">Tradologie Seller EcommerceScreen
+    <screenName name="com.google.android.gms.analytics.samples.mobileplayground.ScreenviewFragment">Tradologie Supplier ScreenViewScreen</screenName>
+    <screenName name="com.google.android.gms.analytics.samples.mobileplayground.EcommerceFragment">Tradologie Supplier EcommerceScreen
 </screenName>
 
     <string name="ga_trackingId">UA-76549483-4</string>

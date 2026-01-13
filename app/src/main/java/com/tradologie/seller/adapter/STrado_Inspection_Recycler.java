@@ -1,4 +1,4 @@
-package com.tradologie.seller.adapter;
+package com.tradologie.supplier.adapter;
 
 import android.content.Context;
 import android.content.Intent;
@@ -10,8 +10,8 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.TextView;
 
-import com.tradologie.seller.R;
-import com.tradologie.seller.other.STrado_InspectionData;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.other.STrado_InspectionData;
 
 import java.util.List;
 

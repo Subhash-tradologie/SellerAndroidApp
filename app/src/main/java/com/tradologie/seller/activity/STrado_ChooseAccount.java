@@ -1,4 +1,4 @@
-package com.tradologie.seller.activity;
+package com.tradologie.supplier.activity;
 
 import android.content.Context;
 import android.content.Intent;
@@ -30,14 +30,14 @@ import android.view.View;
 import android.widget.ImageView;
 import android.widget.TextView;
 
-import com.tradologie.seller.R;
-import com.tradologie.seller.adapter.STrado_AccountRecycler;
-import com.tradologie.seller.database.STradoDB;
-import com.tradologie.seller.interfaces.ItemClickListener;
-import com.tradologie.seller.other.AccountData;
-import com.tradologie.seller.other.SimpleDividerItemDecoration;
-import com.tradologie.seller.other.Utils;
-import com.tradologie.seller.utils.CommonUtils;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.adapter.STrado_AccountRecycler;
+import com.tradologie.supplier.database.STradoDB;
+import com.tradologie.supplier.interfaces.ItemClickListener;
+import com.tradologie.supplier.other.AccountData;
+import com.tradologie.supplier.other.SimpleDividerItemDecoration;
+import com.tradologie.supplier.other.Utils;
+import com.tradologie.supplier.utils.CommonUtils;
 
 import java.util.ArrayList;
 

@@ -1,4 +1,4 @@
-package com.tradologie.seller.activity;
+package com.tradologie.supplier.activity;
 
 import android.os.Build;
 import android.os.Bundle;
@@ -18,9 +18,9 @@ import androidx.appcompat.widget.Toolbar;
 import android.view.View;
 import android.widget.TextView;
 
-import com.tradologie.seller.R;
-import com.tradologie.seller.other.Utils;
-import com.tradologie.seller.utils.CommonUtils;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.other.Utils;
+import com.tradologie.supplier.utils.CommonUtils;
 
 public class STrado_AccountDetails extends AppCompatActivity {
     Toolbar mActionBar;

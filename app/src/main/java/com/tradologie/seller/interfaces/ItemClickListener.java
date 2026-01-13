@@ -1,4 +1,4 @@
-package com.tradologie.seller.interfaces;
+package com.tradologie.supplier.interfaces;
 
 import android.view.View;
 

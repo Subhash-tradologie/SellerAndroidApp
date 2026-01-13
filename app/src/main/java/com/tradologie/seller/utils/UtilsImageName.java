@@ -1,9 +1,9 @@
-package com.tradologie.seller.utils;
+package com.tradologie.supplier.utils;
 
 import android.content.Context;
 import android.os.Environment;
 
-import com.tradologie.seller.database.STradoDB;
+import com.tradologie.supplier.database.STradoDB;
 
 import java.io.File;
 

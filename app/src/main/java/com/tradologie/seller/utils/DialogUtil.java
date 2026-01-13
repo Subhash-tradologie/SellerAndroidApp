@@ -1,4 +1,4 @@
-package com.tradologie.seller.utils;
+package com.tradologie.supplier.utils;
 
 import android.app.AlertDialog;
 import android.app.ProgressDialog;
@@ -10,7 +10,7 @@ import android.content.DialogInterface.OnClickListener;
 import android.content.Intent;
 import android.content.IntentFilter;
 
-import com.tradologie.seller.R;
+import com.tradologie.supplier.R;
 
 
 public class DialogUtil {

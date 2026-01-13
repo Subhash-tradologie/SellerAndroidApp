@@ -1,4 +1,4 @@
-package com.tradologie.seller.interfaces;
+package com.tradologie.supplier.interfaces;
 
 /**
  * Created by Dhananjay on 9/2/2015.

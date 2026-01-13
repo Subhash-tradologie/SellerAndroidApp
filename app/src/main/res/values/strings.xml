@@ -34,7 +34,7 @@
         <item>Transaction</item>
     </string-array>
 
-    <string name="app_name">Tradologie Seller</string>
+    <string name="app_name">Tradologie Supplier</string>
     <string name="txt_coypright">&#169; 2019 supplier.tradologie.com | All right reserved</string>
     <string name="tradologieurl">supplier.tradologie.com</string>
     <string name="email_userId">Email Address / UserID</string>
@@ -60,7 +60,7 @@
     <string name="main_saveconfirmation">Do you want to save your password for this apps?</string>
     <string name="share_header">Choose..</string>
     <string name="share_subject_text">Try out Tradologie App</string>
-    <string name="share_url_playstore">Hey! Have you tried Tradologie mobile app yet? \\n\\nI think you\\\'d like it. \\n\\n https://play.google.com/store/apps/details?id=com.tradologie.seller</string>
+    <string name="share_url_playstore">Hey! Have you tried Tradologie mobile app yet? \\n\\nI think you\\\'d like it. \\n\\n https://play.google.com/store/apps/details?id=com.tradologie.supplier</string>
 
     <string name="logging">Logging in..</string>
     <string name="err_msg_id">Enter valid user ID</string>

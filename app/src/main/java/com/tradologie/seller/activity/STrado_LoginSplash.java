@@ -1,4 +1,4 @@
-package com.tradologie.seller.activity;
+package com.tradologie.supplier.activity;
 
 import android.content.Context;
 import android.content.Intent;
@@ -22,9 +22,9 @@ import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
 import com.google.android.gms.auth.api.signin.GoogleSignInClient;
 import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
 import com.google.android.gms.tasks.Task;
-import com.tradologie.seller.R;
-import com.tradologie.seller.database.STradoDB;
-import com.tradologie.seller.utils.CommonUtils;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.database.STradoDB;
+import com.tradologie.supplier.utils.CommonUtils;
 
 import java.io.IOException;
 import java.net.HttpURLConnection;

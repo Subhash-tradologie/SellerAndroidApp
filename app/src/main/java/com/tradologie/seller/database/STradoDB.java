@@ -1,4 +1,4 @@
-package com.tradologie.seller.database;
+package com.tradologie.supplier.database;
 
 import android.content.ContentValues;
 import android.content.Context;
@@ -6,7 +6,7 @@ import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteOpenHelper;
 
-import com.tradologie.seller.other.AccountData;
+import com.tradologie.supplier.other.AccountData;
 
 import java.util.ArrayList;
 

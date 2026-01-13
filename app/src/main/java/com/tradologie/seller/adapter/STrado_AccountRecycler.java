@@ -1,4 +1,4 @@
-package com.tradologie.seller.adapter;
+package com.tradologie.supplier.adapter;
 
 import android.content.Context;
 import androidx.recyclerview.widget.RecyclerView;
@@ -8,9 +8,9 @@ import android.view.ViewGroup;
 import android.widget.RadioButton;
 import android.widget.TextView;
 
-import com.tradologie.seller.R;
-import com.tradologie.seller.interfaces.ItemClickListener;
-import com.tradologie.seller.other.AccountData;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.interfaces.ItemClickListener;
+import com.tradologie.supplier.other.AccountData;
 
 import java.util.ArrayList;
 

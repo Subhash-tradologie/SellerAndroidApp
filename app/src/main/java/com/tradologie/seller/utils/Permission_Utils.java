@@ -1,4 +1,4 @@
-package com.tradologie.seller.utils;
+package com.tradologie.supplier.utils;
 
 import android.Manifest;
 import android.app.Activity;
@@ -14,7 +14,7 @@ import android.view.View;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import com.tradologie.seller.R;
+import com.tradologie.supplier.R;
 
 public class Permission_Utils {
 

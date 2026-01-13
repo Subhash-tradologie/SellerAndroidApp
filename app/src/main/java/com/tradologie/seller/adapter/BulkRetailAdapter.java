@@ -1,4 +1,4 @@
-package com.tradologie.seller.adapter;
+package com.tradologie.supplier.adapter;
 
 import android.content.Context;
 import androidx.core.content.ContextCompat;
@@ -11,9 +11,9 @@ import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
-import com.tradologie.seller.R;
-import com.tradologie.seller.interfaces.ItemClickListener;
-import com.tradologie.seller.other.BulkRetail_Model;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.interfaces.ItemClickListener;
+import com.tradologie.supplier.other.BulkRetail_Model;
 
 import java.util.ArrayList;
 

@@ -1,4 +1,4 @@
-package com.tradologie.seller.other;
+package com.tradologie.supplier.other;
 
 import android.content.Context;
 import android.graphics.Canvas;
@@ -7,7 +7,7 @@ import androidx.core.content.ContextCompat;
 import androidx.recyclerview.widget.RecyclerView;
 import android.view.View;
 
-import com.tradologie.seller.R;
+import com.tradologie.supplier.R;
 
 public class SimpleDividerItemDecoration extends RecyclerView.ItemDecoration {
     private Drawable mDivider;

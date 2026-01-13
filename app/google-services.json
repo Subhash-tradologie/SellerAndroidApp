@@ -10,7 +10,7 @@
       "client_info": {
         "mobilesdk_app_id": "1:524724703012:android:1e150409094dffb2",
         "android_client_info": {
-          "package_name": "com.tradologie.seller"
+          "package_name": "com.tradologie.supplier"
         }
       },
       "oauth_client": [
@@ -18,7 +18,7 @@
           "client_id": "524724703012-orabhj76v6o95o8e6gp108leb9s7k717.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "com.tradologie.seller",
+            "package_name": "com.tradologie.supplier",
             "certificate_hash": "5e9bb6fe160417f76386084a4c00118a6b7b8397"
           }
         },
@@ -26,7 +26,7 @@
           "client_id": "524724703012-l82o0s9c2i19bgq1ubo6f721q1l1i9qq.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "com.tradologie.seller",
+            "package_name": "com.tradologie.supplier",
             "certificate_hash": "614cc66e8444a50821103a05cb6f64785491fc72"
           }
         },

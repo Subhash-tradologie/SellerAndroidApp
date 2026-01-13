@@ -1,4 +1,4 @@
-package com.tradologie.seller.utils;
+package com.tradologie.supplier.utils;
 
 import android.app.Activity;
 import android.app.AlertDialog;
@@ -8,7 +8,7 @@ import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
 
-import com.tradologie.seller.R;
+import com.tradologie.supplier.R;
 
 
 public class Document_Download_Manager_Alert extends Activity {

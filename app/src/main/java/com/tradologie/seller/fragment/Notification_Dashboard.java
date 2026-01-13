@@ -1,4 +1,4 @@
-package com.tradologie.seller.fragment;
+package com.tradologie.supplier.fragment;
 
 
 import android.app.Activity;
@@ -38,16 +38,16 @@ import android.widget.Toast;
 import com.loopj.android.http.AsyncHttpClient;
 import com.loopj.android.http.JsonHttpResponseHandler;
 import com.loopj.android.http.RequestParams;
-import com.tradologie.seller.R;
-import com.tradologie.seller.adapter.STrado_LiveNotification_Recycler;
-import com.tradologie.seller.adapter.STrado_NotificationOrderStatus_Recycler;
-import com.tradologie.seller.adapter.STrado_Notification_Recycler;
-import com.tradologie.seller.database.STradoDB;
-import com.tradologie.seller.other.STrado_LiveNotificationDataSet;
-import com.tradologie.seller.other.STrado_NotificationDataSet;
-import com.tradologie.seller.other.STrado_NotificationOrderStatusDataSet;
-import com.tradologie.seller.other.SimpleDividerItemDecoration;
-import com.tradologie.seller.utils.SessionManager;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.adapter.STrado_LiveNotification_Recycler;
+import com.tradologie.supplier.adapter.STrado_NotificationOrderStatus_Recycler;
+import com.tradologie.supplier.adapter.STrado_Notification_Recycler;
+import com.tradologie.supplier.database.STradoDB;
+import com.tradologie.supplier.other.STrado_LiveNotificationDataSet;
+import com.tradologie.supplier.other.STrado_NotificationDataSet;
+import com.tradologie.supplier.other.STrado_NotificationOrderStatusDataSet;
+import com.tradologie.supplier.other.SimpleDividerItemDecoration;
+import com.tradologie.supplier.utils.SessionManager;
 
 import cz.msebera.android.httpclient.Header;
 import org.json.JSONArray;

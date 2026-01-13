@@ -1,4 +1,4 @@
-package com.tradologie.seller.fragment;
+package com.tradologie.supplier.fragment;
 
 import android.app.Activity;
 import android.app.ProgressDialog;
@@ -26,21 +26,21 @@ import android.widget.Spinner;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import com.tradologie.seller.R;
-import com.tradologie.seller.activity.My_Accounts;
-import com.tradologie.seller.adapter.MembershipType_Adapter;
-import com.tradologie.seller.database.STradoDB;
-import com.tradologie.seller.other.MembershipPlan;
-import com.tradologie.seller.pojo.ApiClient;
-import com.tradologie.seller.pojo.MembershipDetail;
-import com.tradologie.seller.pojo.MembershipResult;
-import com.tradologie.seller.pojo.Membership_GetList;
-import com.tradologie.seller.pojo.Membership_Submit;
-import com.tradologie.seller.pojo.Membership_VendorPlan;
-import com.tradologie.seller.pojo.ResultVendorPlan;
-import com.tradologie.seller.pojo.Result_Success;
-import com.tradologie.seller.utils.CustomSwipeRefresh;
-import com.tradologie.seller.utils.DialogUtil;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.activity.My_Accounts;
+import com.tradologie.supplier.adapter.MembershipType_Adapter;
+import com.tradologie.supplier.database.STradoDB;
+import com.tradologie.supplier.other.MembershipPlan;
+import com.tradologie.supplier.pojo.ApiClient;
+import com.tradologie.supplier.pojo.MembershipDetail;
+import com.tradologie.supplier.pojo.MembershipResult;
+import com.tradologie.supplier.pojo.Membership_GetList;
+import com.tradologie.supplier.pojo.Membership_Submit;
+import com.tradologie.supplier.pojo.Membership_VendorPlan;
+import com.tradologie.supplier.pojo.ResultVendorPlan;
+import com.tradologie.supplier.pojo.Result_Success;
+import com.tradologie.supplier.utils.CustomSwipeRefresh;
+import com.tradologie.supplier.utils.DialogUtil;
 
 import java.util.ArrayList;
 import java.util.Objects;

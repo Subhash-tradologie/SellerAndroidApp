@@ -1,4 +1,4 @@
-package com.tradologie.seller.activity;
+package com.tradologie.supplier.activity;
 
 import android.os.Build;
 import android.os.Bundle;
@@ -19,10 +19,10 @@ import android.view.MenuItem;
 import android.view.View;
 import android.widget.TextView;
 
-import com.tradologie.seller.R;
-import com.tradologie.seller.fragment.UserPrefsFragment;
-import com.tradologie.seller.other.Utils;
-import com.tradologie.seller.utils.CommonUtils;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.fragment.UserPrefsFragment;
+import com.tradologie.supplier.other.Utils;
+import com.tradologie.supplier.utils.CommonUtils;
 
 
 public class Strado_Settings extends AppCompatActivity {

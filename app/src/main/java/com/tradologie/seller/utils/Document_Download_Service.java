@@ -1,4 +1,4 @@
-package com.tradologie.seller.utils;
+package com.tradologie.supplier.utils;
 
 import android.app.DownloadManager;
 import android.app.Service;
@@ -19,7 +19,7 @@ import androidx.core.content.FileProvider;
 import android.webkit.MimeTypeMap;
 import android.widget.Toast;
 
-import com.tradologie.seller.R;
+import com.tradologie.supplier.R;
 
 import java.io.File;
 import java.io.IOException;

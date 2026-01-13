@@ -1,4 +1,4 @@
-package com.tradologie.seller.serviceonlinereceiver;
+package com.tradologie.supplier.serviceonlinereceiver;
 
 import com.appsflyer.AppsFlyerLib;
 import com.google.firebase.messaging.FirebaseMessagingService;

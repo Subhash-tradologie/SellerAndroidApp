@@ -1,4 +1,4 @@
-package com.tradologie.seller.adapter;
+package com.tradologie.supplier.adapter;
 
 import android.content.Context;
 import android.util.SparseArray;
@@ -9,16 +9,16 @@ import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentManager;
 import androidx.fragment.app.FragmentStatePagerAdapter;
 
-import com.tradologie.seller.fragment.Authorized_Person;
-import com.tradologie.seller.fragment.BankDetails;
-import com.tradologie.seller.fragment.BulkRetail;
-import com.tradologie.seller.fragment.CompanyDetails;
-import com.tradologie.seller.fragment.Documents;
-import com.tradologie.seller.fragment.Information;
-import com.tradologie.seller.fragment.LegalDocuments;
-import com.tradologie.seller.fragment.LoginControl;
-import com.tradologie.seller.fragment.MembershipType;
-import com.tradologie.seller.fragment.SellingLocation;
+import com.tradologie.supplier.fragment.Authorized_Person;
+import com.tradologie.supplier.fragment.BankDetails;
+import com.tradologie.supplier.fragment.BulkRetail;
+import com.tradologie.supplier.fragment.CompanyDetails;
+import com.tradologie.supplier.fragment.Documents;
+import com.tradologie.supplier.fragment.Information;
+import com.tradologie.supplier.fragment.LegalDocuments;
+import com.tradologie.supplier.fragment.LoginControl;
+import com.tradologie.supplier.fragment.MembershipType;
+import com.tradologie.supplier.fragment.SellingLocation;
 
 /**
  * PagerAdapter for ViewPager using AndroidX

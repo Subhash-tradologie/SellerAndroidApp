@@ -1,4 +1,4 @@
-package com.tradologie.seller.timer;
+package com.tradologie.supplier.timer;
 
 import android.content.Context;
 import android.content.res.TypedArray;
@@ -8,7 +8,7 @@ import android.graphics.Rect;
 import android.text.TextUtils;
 import android.view.View;
 
-import com.tradologie.seller.R;
+import com.tradologie.supplier.R;
 
 /**
  * Base Countdown

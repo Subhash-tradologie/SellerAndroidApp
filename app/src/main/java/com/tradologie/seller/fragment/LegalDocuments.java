@@ -1,4 +1,4 @@
-package com.tradologie.seller.fragment;
+package com.tradologie.supplier.fragment;
 
 import android.app.Activity;
 import android.app.ProgressDialog;
@@ -40,16 +40,16 @@ import android.widget.Toast;
 import com.loopj.android.http.AsyncHttpClient;
 import com.loopj.android.http.JsonHttpResponseHandler;
 import com.loopj.android.http.RequestParams;
-import com.tradologie.seller.R;
-import com.tradologie.seller.activity.My_Accounts;
-import com.tradologie.seller.activity.UploadStatusDelegate;
-import com.tradologie.seller.database.STradoDB;
-import com.tradologie.seller.localstorage.FileUtils;
-import com.tradologie.seller.utils.CustomSwipeRefresh;
-import com.tradologie.seller.utils.DialogUtil;
-import com.tradologie.seller.utils.Document_Download_Service;
-import com.tradologie.seller.utils.SessionManager;
-import com.tradologie.seller.utils.Utility;
+import com.tradologie.supplier.R;
+import com.tradologie.supplier.activity.My_Accounts;
+import com.tradologie.supplier.activity.UploadStatusDelegate;
+import com.tradologie.supplier.database.STradoDB;
+import com.tradologie.supplier.localstorage.FileUtils;
+import com.tradologie.supplier.utils.CustomSwipeRefresh;
+import com.tradologie.supplier.utils.DialogUtil;
+import com.tradologie.supplier.utils.Document_Download_Service;
+import com.tradologie.supplier.utils.SessionManager;
+import com.tradologie.supplier.utils.Utility;
 
 import net.gotev.uploadservice.data.UploadInfo;
 import net.gotev.uploadservice.data.UploadNotificationConfig;

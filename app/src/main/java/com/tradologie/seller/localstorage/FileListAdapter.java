@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.tradologie.seller.localstorage;
+package com.tradologie.supplier.localstorage;
 
 import android.content.Context;
 import android.view.LayoutInflater;
@@ -23,7 +23,7 @@ import android.view.ViewGroup;
 import android.widget.BaseAdapter;
 import android.widget.TextView;
 
-import com.tradologie.seller.R;
+import com.tradologie.supplier.R;
 
 import java.io.File;
 import java.util.ArrayList;

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.tradologie.seller.localstorage;
+package com.tradologie.supplier.localstorage;
 
 import android.app.ActionBar;
 import android.content.BroadcastReceiver;
@@ -38,7 +38,7 @@ import android.view.Menu;
 import android.view.MenuItem;
 import android.widget.Toast;
 
-import com.tradologie.seller.R;
+import com.tradologie.supplier.R;
 
 import java.io.File;
 

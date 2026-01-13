@@ -1,4 +1,4 @@
-package com.tradologie.seller;
+package com.tradologie.supplier;
 
 import androidx.test.ext.junit.runners.AndroidJUnit4;
 import androidx.test.platform.app.InstrumentationRegistry;
@@ -26,6 +26,6 @@ public class ExampleInstrumentedTest {
         Context appContext = InstrumentationRegistry.getInstrumentation().getTargetContext();
 
         // Assert that the package name is correct.
-        assertEquals("com.tradologie.seller", appContext.getPackageName());
+        assertEquals("com.tradologie.supplier", appContext.getPackageName());
     }
 }

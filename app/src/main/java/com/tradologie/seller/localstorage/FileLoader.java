@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.tradologie.seller.localstorage;
+package com.tradologie.supplier.localstorage;
 
 import android.content.Context;
 import android.os.FileObserver;

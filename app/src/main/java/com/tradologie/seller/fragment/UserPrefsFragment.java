@@ -1,4 +1,4 @@
-package com.tradologie.seller.fragment;
+package com.tradologie.supplier.fragment;
 
 import android.content.Context;
 import android.content.Intent;
@@ -14,7 +14,7 @@ import android.preference.SwitchPreference;
 import android.provider.Settings;
 import android.widget.Toast;
 
-import com.tradologie.seller.R;
+import com.tradologie.supplier.R;
 
 
 public class UserPrefsFragment extends PreferenceFragment implements OnSharedPreferenceChangeListener {
